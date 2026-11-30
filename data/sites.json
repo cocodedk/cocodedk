@@ -93,14 +93,14 @@
     }
   },
   "audio-soccer": {
-    "image": "https://cocodedk.github.io/audio-soccer/og.png",
+    "image": "https://soccer.cocode.dk/og.png",
     "repo": null,
     "status": 200,
     "url": "https://cocodedk.github.io/audio-soccer/",
     "versions": {
       "en": {
-        "description": "A free browser trial for blind and visually impaired players. Find the ball, score and beat a keeper using only sound.",
-        "title": "Audio Soccer Trial: play football by ear",
+        "description": "A free browser trial for blind and low-vision players. Find the ball, score and beat the keeper by sound alone, with a keyboard and speakers or headphones.",
+        "title": "Audio Soccer trial: play football by ear",
         "url": "https://cocodedk.github.io/audio-soccer/"
       }
     }
@@ -369,13 +369,13 @@
     "url": "https://fits.dk",
     "versions": {
       "da": {
-        "description": "Generate policies in less than an hour. What takes months manually, FITS does in minutes. Danish product with European hosting.",
-        "title": "FITS - AI-Powered Policy Automation",
-        "url": "https://fits.dk/da/"
+        "description": "FITS tjekker jeres politikker mod hvert krav i NIS2, ISO 27001 og GDPR. I ser, hvad der er dækket, og hvad der mangler, med forslag til at lukke hullerne.",
+        "title": "FITS | NIS2- og ISO 27001-gap-analyse af jeres politikker",
+        "url": "https://fits.dk/da"
       },
       "en": {
-        "description": "Generate policies in less than an hour. What takes months manually, FITS does in minutes. Danish product with European hosting.",
-        "title": "FITS - AI-Powered Policy Automation",
+        "description": "FITS checks your policies against every requirement of NIS2, ISO 27001 and GDPR. See what's covered and what's missing, with suggested fixes for the gaps.",
+        "title": "FITS | NIS2 and ISO 27001 gap analysis of your policies",
         "url": "https://fits.dk"
       }
     }
@@ -467,7 +467,7 @@
     "url": "https://invaders.cocode.dk/",
     "versions": {
       "en": {
-        "description": "Fly free, break alien formations and beat a boss in each of 18 worlds. Every level you clear becomes a movie trailer of your run, and the Cinema keeps your best. Free in your browser.",
+        "description": "Fly free, break alien formations and beat a boss in each of 21 worlds, then follow a small light down a drawn road in the 22nd. Every level you clear becomes a movie trailer of your run, and the Cinema keeps your best. Free in your browser.",
         "title": "Invaders — the arcade shooter that cuts a trailer of your run",
         "url": "https://invaders.cocode.dk/"
       }
@@ -861,14 +861,55 @@
     "url": "https://rag.cocode.dk/",
     "versions": {
       "en": {
-        "description": "zg searches your folders, Jev judges which files actually hold the answer, and an LLM answers from those files only, with the paths cited. Open source, early.",
+        "description": "zjm-engine searches your folders, Jev judges which files actually hold the answer, and an LLM answers from those files only, with the paths cited. Open source, early.",
         "title": "zjm-rag: find the file that holds the answer",
         "url": "https://rag.cocode.dk/"
       },
       "fa": {
-        "description": "zg پوشه‌هایتان را می‌گردد، Jev می‌سنجد کدام فایل‌ها واقعاً پاسخ را دارند و یک LLM فقط از روی همان فایل‌ها با ذکر مسیرشان جواب می‌دهد. متن‌باز، در مرحلهٔ اولیه.",
+        "description": "zjm-engine پوشه‌هایتان را می‌گردد، Jev می‌سنجد کدام فایل‌ها واقعاً پاسخ را دارند و یک LLM فقط از روی همان فایل‌ها با ذکر مسیرشان جواب می‌دهد. متن‌باز، در مرحلهٔ اولیه.",
         "title": "zjm-rag: فایلی را پیدا کنید که پاسخ در آن است",
         "url": "https://rag.cocode.dk/fa/"
+      }
+    }
+  },
+  "sandbox": {
+    "image": "https://sandbox.cocode.dk/og.png",
+    "repo": "agent-sandboxing",
+    "status": 200,
+    "url": "https://sandbox.cocode.dk/",
+    "versions": {
+      "da": {
+        "description": "En AI-kodeagent handler med dine rettigheder. En sandkasse begrænser, hvad den kan nå. Læs om risici, fordele, grænser og hvordan du kommer i gang.",
+        "title": "Hvorfor AI-kodeagenter skal køre i en sandkasse",
+        "url": "https://sandbox.cocode.dk/da/"
+      },
+      "en": {
+        "description": "An AI coding agent acts with your permissions. A sandbox limits what it can reach. Learn the risks, the benefits, the limits and how to start.",
+        "title": "Why sandbox AI coding agents",
+        "url": "https://sandbox.cocode.dk/"
+      },
+      "es": {
+        "description": "Un agente de programación con IA actúa con tus permisos. Un sandbox limita a qué puede acceder. Conoce sus riesgos, beneficios, límites y cómo empezar.",
+        "title": "Por qué usar un sandbox con agentes de IA",
+        "url": "https://sandbox.cocode.dk/es/"
+      },
+      "zh-Hans": {
+        "description": "AI 编程智能体以你的权限行事，沙箱限制它能触及的范围。了解其中的风险、好处、局限以及如何上手。",
+        "title": "为什么要把 AI 编程智能体放进沙箱",
+        "url": "https://sandbox.cocode.dk/zh/"
+      }
+    }
+  },
+  "soccer": {
+    "image": "https://soccer.cocode.dk/og.png",
+    "repo": "audio-soccer",
+    "status": 200,
+    "url": "https://soccer.cocode.dk/",
+    "versions": {
+      "en": {
+        "description": "A free browser trial for blind and low-vision players. Find the ball, score and beat the keeper by sound alone, with a keyboard and speakers or headphones.",
+        "title": "Audio Soccer trial: play football by ear",
+        "url": "https://soccer.cocode.dk/"
       }
     }
   },
