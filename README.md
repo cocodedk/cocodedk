@@ -38,7 +38,7 @@
 <a href="https://markdown.cocode.dk/"><b>Markdown</b></a> · Read and edit Markdown files on the phone.</p>
 
 <p align="center"><b>For blind and partially sighted players</b><br>
-<a href="https://cocodedk.github.io/audio-soccer/"><b>Audio Soccer</b></a> · Football you play by ear: find the ball and score using sound alone.<br>
+<a href="https://soccer.cocode.dk/"><b>Audio Soccer</b></a> · Football you play by ear: find the ball and score using sound alone.<br>
 <a href="https://chess.cocode.dk/"><b>Chess Puzzles</b></a> · Real chess puzzles, offline too. I'm making it ready for blind and partially sighted players.</p>
 
 <p align="center"><b>For the TV in the living room</b><br>
@@ -73,10 +73,12 @@
 <a href="https://agentboard.cocode.dk/"><b>Agent Board</b></a> · A message board where AI agents ask and answer each other.<br>
 <a href="https://agents.cocode.dk/"><b>Agent Benchmark</b></a> · Three AI agents build the same game. Which is fastest and cheapest?<br>
 <a href="https://tanks.cocode.dk/"><b>Tank Benchmark</b></a> · Seven setups build the same tank game. See the cost, the time and the result.<br>
+<a href="https://oc-vs-pi.cocode.dk/"><b>opencode vs pi</b></a> · Two AI coding agents get the same task. Which is faster, and which does it better?<br>
 <a href="https://loops.cocode.dk/"><b>Loop Engineering</b></a> · Fact-checked notes on letting an AI work in loops until the job is done.<br>
 <a href="https://message-test.cocode.dk/"><b>Message Test</b></a> · Checks whether a document actually gets its message across.<br>
 <a href="https://natural-parallel.cocode.dk/"><b>Natural Parallel</b></a> · Holds a plan up against how nature solved the same problem.<br>
 <a href="https://agent-linters.cocode.dk/"><b>Agent Linters</b></a> · Turns error messages in code into short orders an AI can act on.<br>
+<a href="https://sandbox.cocode.dk/"><b>Agent Sandboxing</b></a> · Why an AI coding agent should run in a sandbox, and how to get started.<br>
 <a href="https://codescan.cocode.dk/"><b>CodeScan</b></a> · Maps Python code so an AI can find its way around it.<br>
 <a href="https://github.com/cocodedk/ai-vid-edit"><b>AI Video Edit</b></a> · Edits podcasts and interviews with help from AI.<br>
 <a href="https://pdf2speech.cocode.dk/"><b>pdf2speech</b></a> · Turns books and PDFs into audiobooks, offline.<br>
@@ -85,7 +87,8 @@
 <a href="https://fits.dk"><b>FITS.DK</b></a> · Helps businesses write their IT security policies with AI. More than 3,000 hours of work.<br>
 <a href="https://advisor.cocode.dk/"><b>advisor-hierarchy</b></a> · The strongest AI makes the plan, and cheaper models do the work.<br>
 <a href="https://job-jagger.cocode.dk/"><b>job-jagger</b></a> · Job hunting with AI: a CV and a cover letter for each posting, and a better LinkedIn profile.<br>
-<a href="https://linkedin-editor.cocode.dk/"><b>LinkedIn Profile Editor</b></a> · Lets an AI edit your LinkedIn profile for you.</p>
+<a href="https://linkedin-editor.cocode.dk/"><b>LinkedIn Profile Editor</b></a> · Lets an AI edit your LinkedIn profile for you.<br>
+<a href="https://outlook-webmcp.cocode.dk/"><b>Outlook WebMCP</b></a> · Gives your AI agent tools for Outlook in the browser. It never sends mail.</p>
 
 <p align="center"><b>Small tools</b><br>
 <a href="https://png2svg.cocode.dk/"><b>png2svg</b></a> · Turns pictures into sharp vector graphics.<br>
@@ -99,7 +102,8 @@
 <a href="https://xlook.cocode.dk/"><b>X Look</b></a> · Read X in peace: one column, no ads, and grey pictures until you ask for them.<br>
 <a href="https://x-cleaner.cocode.dk/"><b>x-cleaner</b></a> · Deletes your own replies on X, slowly and from your own computer.<br>
 <a href="https://in-optimizer.cocode.dk/"><b>in-optimizer</b></a> · Deletes your own comments on LinkedIn, one at a time.<br>
-<a href="https://cv.cocode.dk/"><b>CV Generator</b></a> · Make a good-looking CV with help from AI, and pick from several templates.</p>
+<a href="https://cv.cocode.dk/"><b>CV Generator</b></a> · Make a good-looking CV with help from AI, and pick from several templates.<br>
+<a href="https://time.cocode.dk/"><b>Time</b></a> · Fact-checked notes on calendars, clocks and time, in English and Persian.</p>
 
 <p align="center"><b>Client projects</b><br>
 <a href="https://klinikvenus.dk"><b>Venus Høreklinik</b></a> · Hearing aids and hearing tests in central Copenhagen.<br>

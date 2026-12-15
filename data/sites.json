@@ -92,19 +92,6 @@
       }
     }
   },
-  "audio-soccer": {
-    "image": "https://cocodedk.github.io/audio-soccer/og.png",
-    "repo": null,
-    "status": 200,
-    "url": "https://cocodedk.github.io/audio-soccer/",
-    "versions": {
-      "en": {
-        "description": "A free browser trial for blind and visually impaired players. Find the ball, score and beat a keeper using only sound.",
-        "title": "Audio Soccer Trial: play football by ear",
-        "url": "https://cocodedk.github.io/audio-soccer/"
-      }
-    }
-  },
   "barrage": {
     "image": "https://barrage.cocode.dk/og.png",
     "repo": "barrage",
@@ -697,6 +684,37 @@
       }
     }
   },
+  "oc-vs-pi": {
+    "image": "https://oc-vs-pi.cocode.dk/og.png",
+    "repo": "oc-vs-pi",
+    "status": 200,
+    "url": "https://oc-vs-pi.cocode.dk/",
+    "versions": {
+      "en": {
+        "description": "Both agents passed all 46 hidden checks in five rounds on one task. See the timings, model calls, token counts and pi's list-price estimate, plus how to rerun it.",
+        "title": "opencode vs pi benchmark: five rounds, one task | Cocode",
+        "url": "https://oc-vs-pi.cocode.dk/"
+      },
+      "fa": {
+        "description": "هر دو عامل در پنج دور روی یک تسک، هر ۴۶ بررسی پنهان را پاس کردند. زمان‌ها، فراخوانی‌ها، توکن‌ها و برآورد قیمت pi را ببینید و خودتان اجرا کنید.",
+        "title": "مقایسه opencode و pi: بنچمارک پنج‌دوره‌ای کدنویسی | کوکود",
+        "url": "https://oc-vs-pi.cocode.dk/fa/"
+      }
+    }
+  },
+  "outlook-webmcp": {
+    "image": "https://outlook-webmcp.cocode.dk/og.png",
+    "repo": "outlook-webmcp",
+    "status": 200,
+    "url": "https://outlook-webmcp.cocode.dk/",
+    "versions": {
+      "en": {
+        "description": "Seven WebMCP tools for Outlook on the web. Reads the open page, makes no network calls, and never sends mail. Free and open source.",
+        "title": "Outlook WebMCP: your AI agent in Outlook, nothing leaves the tab",
+        "url": "https://outlook-webmcp.cocode.dk/"
+      }
+    }
+  },
   "parvaz": {
     "image": "https://parvaz.cocode.dk/og.png",
     "repo": "parvaz",
@@ -872,6 +890,47 @@
       }
     }
   },
+  "sandbox": {
+    "image": "https://sandbox.cocode.dk/og.png",
+    "repo": "agent-sandboxing",
+    "status": 200,
+    "url": "https://sandbox.cocode.dk/",
+    "versions": {
+      "da": {
+        "description": "En AI-kodeagent handler med dine rettigheder. En sandkasse begrænser, hvad den kan nå. Læs om risici, fordele, grænser og hvordan du kommer i gang.",
+        "title": "Hvorfor AI-kodeagenter skal køre i en sandkasse",
+        "url": "https://sandbox.cocode.dk/da/"
+      },
+      "en": {
+        "description": "An AI coding agent acts with your permissions. A sandbox limits what it can reach. Learn the risks, the benefits, the limits and how to start.",
+        "title": "Why sandbox AI coding agents",
+        "url": "https://sandbox.cocode.dk/"
+      },
+      "es": {
+        "description": "Un agente de programación con IA actúa con tus permisos. Un sandbox limita a qué puede acceder. Conoce sus riesgos, beneficios, límites y cómo empezar.",
+        "title": "Por qué usar un sandbox con agentes de IA",
+        "url": "https://sandbox.cocode.dk/es/"
+      },
+      "zh-Hans": {
+        "description": "AI 编程智能体以你的权限行事，沙箱限制它能触及的范围。了解其中的风险、好处、局限以及如何上手。",
+        "title": "为什么要把 AI 编程智能体放进沙箱",
+        "url": "https://sandbox.cocode.dk/zh/"
+      }
+    }
+  },
+  "soccer": {
+    "image": "https://soccer.cocode.dk/og.png",
+    "repo": "audio-soccer",
+    "status": 200,
+    "url": "https://soccer.cocode.dk/",
+    "versions": {
+      "en": {
+        "description": "A free browser trial for blind and low-vision players. Find the ball, score and beat the keeper by sound alone, with a keyboard and speakers or headphones.",
+        "title": "Audio Soccer trial: play football by ear",
+        "url": "https://soccer.cocode.dk/"
+      }
+    }
+  },
   "swanready": {
     "image": "https://swanready.cocode.dk/og.png",
     "repo": "swanready-story",
@@ -941,6 +1000,24 @@
         "description": "بازی تای فایتر را در مرورگر اجرا کن. با جنگنده‌ای سه‌بعدی و کم‌پلی‌گان به ایکس‌وینگ‌ها شلیک کن و با صفحه‌کلید یا کنترل لمسی از این بخش دفاع کن. آمادهٔ پروازی؟",
         "title": "بازی تای فایتر: نبرد فضایی سه‌بعدی در مرورگر | Cocode",
         "url": "https://tiefighter.cocode.dk/fa/"
+      }
+    }
+  },
+  "time": {
+    "image": "https://time.cocode.dk/og.png",
+    "repo": "time",
+    "status": 200,
+    "url": "https://time.cocode.dk/",
+    "versions": {
+      "en": {
+        "description": "73 fact-checked notes on calendars, clocks, astronomy, sacred time and time perception, from prehistory to today, in English and Persian.",
+        "title": "Time, calendars and timekeeping: a reference library",
+        "url": "https://time.cocode.dk/"
+      },
+      "fa": {
+        "description": "۷۳ یادداشت سنجیده دربارهٔ گاه‌شماری، ساعت، نجوم، زمان قدسی و ادراک زمان، از پیش‌ازتاریخ تا امروز، به فارسی و انگلیسی.",
+        "title": "زمان، گاه‌شماری و زمان‌سنجی: کتابخانه‌ای مرجع",
+        "url": "https://time.cocode.dk/fa/"
       }
     }
   },
