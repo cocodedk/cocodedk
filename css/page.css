@@ -43,6 +43,7 @@ figcaption.sc{margin-top:12px}
 .scene__dots{flex:1;min-width:16px;border-bottom:2px dotted currentColor;opacity:.4;transform:translateY(-4px)}
 .scene__title{font-size:clamp(2.5rem,11vw,3.4rem);line-height:1.02;letter-spacing:-.012em;margin:14px 0 10px;text-wrap:balance}
 .scene__desc{max-width:30em;font-size:1.0625rem;line-height:1.5}
+.scene__desc+.scene__desc{margin-top:8px}
 .work__link,.work__get{display:inline-flex;align-items:center;min-height:48px;margin-top:4px;font-weight:520;text-decoration-color:var(--accent)}
 .scene .work__link:hover,.scene .work__get:hover{text-decoration-thickness:2px}
 .work__get{display:flex;width:max-content;margin-top:0}
