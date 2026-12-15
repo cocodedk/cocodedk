@@ -61,7 +61,26 @@
   "url": "https://guard.cocode.dk/",
   "image": "https://guard.cocode.dk/og.png",
   "category": "Netværkssikkerhed til hjemmet",
-  "offers": {"@type": "Offer", "price": "2995", "priceCurrency": "DKK", "url": "https://guard.cocode.dk/"},
+  "offers": {
+    "@type": "Offer",
+    "price": "2995",
+    "priceCurrency": "DKK",
+    "url": "https://guard.cocode.dk/",
+    "availability": "https://schema.org/InStock",
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {"@type": "MonetaryAmount", "value": 0, "currency": "DKK"},
+      "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "DK"}
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "DK",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 14,
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnFees": "https://schema.org/ReturnShippingFees"
+    }
+  },
   "brand": {"@type": "Brand", "name": "Cocode"},
   "manufacturer": {"@id": "https://cocode.dk"}
 }
