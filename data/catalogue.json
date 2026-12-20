@@ -93,7 +93,6 @@
     { "id": "nick-autoteknik", "group": "kunder", "name": "Nick Autoteknik", "line": "Autoværksted i Rødovre.", "url": "https://nick-autoteknik.dk", "image": "https://raw.githubusercontent.com/cocodedk/nick-autoteknik/master/public/og.png" },
     { "id": "manuel-terapi", "group": "kunder", "name": "Klinik for Manuel Terapi", "line": "Hjemmeside til en klinik.", "url": "https://cocodedk.github.io/klinik-for-manuel-terapi/", "picture": "house", "motif": "back" },
     { "id": "unity", "group": "kunder", "name": "Unity Foundation", "line": "Hjemmeside til en velgørende forening.", "url": "https://github.com/cocodedk/unity-foundation", "picture": "house", "motif": "dove" },
-    { "id": "blaak", "group": "kunder", "name": "Blaak Dental", "line": "Hjemmeside til en tandklinik i Rotterdam, på fire sprog.", "picture": "house", "motif": "browser" },
     { "id": "rahimi-tires", "group": "kunder", "name": "Rahimi Tires", "line": "Dækkatalog, du kan søge i efter størrelse, mærke og pris.", "picture": "house", "motif": "workshop" },
     { "id": "mentis", "group": "kunder", "name": "Mentis", "line": "Forslag til en ny hjemmeside for en klinik.", "url": "https://cocodedk.github.io/mentis/", "picture": "house", "motif": "dove" },
     { "id": "linkedin-extension", "hidden": "Babak hid it" },

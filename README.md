@@ -122,7 +122,6 @@
 <a href="https://nick-autoteknik.dk"><b>Nick Autoteknik</b></a> · A car repair shop in Rødovre.<br>
 <a href="https://cocodedk.github.io/klinik-for-manuel-terapi/"><b>Klinik for Manuel Terapi</b></a> · A website for a clinic.<br>
 <a href="https://github.com/cocodedk/unity-foundation"><b>Unity Foundation</b></a> · A website for a charity.<br>
-<b>Blaak Dental</b> · A website for a dental clinic in Rotterdam, in four languages.<br>
 <b>Rahimi Tires</b> · A tyre catalogue you can search by size, brand and price.<br>
 <a href="https://cocodedk.github.io/mentis/"><b>Mentis</b></a> · A proposal for a new website for a clinic.</p>
 
