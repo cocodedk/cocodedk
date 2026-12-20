@@ -6,7 +6,7 @@
 import fs from 'fs';
 import path from 'path';
 import { discoverSites } from './discover.js';
-import { gatherSite, settle } from './gather.js';
+import { gatherSite, settle, withOwnPictures } from './gather.js';
 import { shrink, housePicture } from './pictures.js';
 import { DATA, picturePath } from './paths.js';
 import { renderCatalogue, keptBlocks, isHidden } from './render.js';
@@ -101,7 +101,7 @@ async function gatherAll(before, catalogue, notes) {
     .map((entry) => ({ id: entry.id, url: entry.url, repo: null }));
   const sites = [...found, ...extras];
   const records = await pool(sites, AT_ONCE, (site) => gather(site, before[site.id]));
-  const after = Object.fromEntries(sites.map((site, index) => [site.id, records[index]]));
+  const after = withOwnPictures(Object.fromEntries(sites.map((site, index) => [site.id, records[index]])), catalogue?.entries ?? []);
   await refreshPictures(after, notes);
   return after;
 }

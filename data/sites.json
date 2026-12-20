@@ -715,6 +715,19 @@
       }
     }
   },
+  "nick-autoteknik": {
+    "image": "https://raw.githubusercontent.com/cocodedk/nick-autoteknik/master/public/og.png",
+    "repo": null,
+    "status": 200,
+    "url": "https://nick-autoteknik.dk",
+    "versions": {
+      "da": {
+        "description": "Professionel bilservice og reparation af alle bilmærker",
+        "title": "Nick Autoteknik - Autoværksted i Rødovre",
+        "url": "https://nick-autoteknik.dk"
+      }
+    }
+  },
   "nightgallery": {
     "image": "https://nightgallery.cocode.dk/og.png",
     "repo": "night-gallery",
