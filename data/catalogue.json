@@ -84,7 +84,7 @@
     { "id": "klinikvenus", "group": "kunder", "name": "Venus Høreklinik", "line": "Høreapparater og høretest i København K.", "url": "https://klinikvenus.dk", "front": true },
     { "id": "roitankerne", "group": "kunder", "name": "Ro i Tankerne", "line": "Samtaler for unge og vejledning til forældre.", "url": "https://roitankerne.dk", "front": true },
     { "id": "lpterapi", "group": "kunder", "name": "LP Terapi", "line": "Parterapi i Roskilde, Slagelse og online.", "url": "https://lpterapi.dk", "front": true },
-    { "id": "nick-autoteknik", "group": "kunder", "name": "Nick Autoteknik", "line": "Autoværksted i Rødovre.", "url": "https://nick-autoteknik.dk", "picture": "house", "motif": "workshop", "front": true },
+    { "id": "nick-autoteknik", "group": "kunder", "name": "Nick Autoteknik", "line": "Autoværksted i Rødovre.", "url": "https://nick-autoteknik.dk", "image": "https://raw.githubusercontent.com/cocodedk/nick-autoteknik/master/public/og.png", "front": true },
     { "id": "manuel-terapi", "group": "kunder", "name": "Klinik for Manuel Terapi", "line": "Hjemmeside til en klinik.", "picture": "house", "motif": "back" },
     { "id": "unity", "group": "kunder", "name": "Unity Foundation", "line": "Hjemmeside til en velgørende forening.", "picture": "house", "motif": "dove" },
     { "id": "linkedin-extension", "hidden": "Babak hid it" },

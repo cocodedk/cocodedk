@@ -1,6 +1,6 @@
 /** @jest-environment node */
 // The collector runs in Node: jsdom is a library here, not the test environment.
-import { gatherSite, settle } from '../scripts/sites/gather';
+import { gatherSite, settle, withOwnPictures } from '../scripts/sites/gather';
 
 const site = { id: 'chess', url: 'https://chess.cocode.dk/', repo: 'chess-puzzles' };
 
@@ -90,5 +90,12 @@ describe('settling what a gather brought back', () => {
   test('should take a fresh record as it is', () => {
     const fresh = { ...previous, status: 404, image: null, versions: {} };
     expect(settle(site, fresh, previous)).toBe(fresh);
+  });
+});
+
+describe('an entry\'s own picture', () => {
+  test('should replace the picture the site shares', () => {
+    const records = { nick: { url: 'https://nick.dk', image: 'https://nick.dk/logo.png' } };
+    expect(withOwnPictures(records, [{ id: 'nick', image: 'https://raw.example/og.png' }]).nick.image).toBe('https://raw.example/og.png');
   });
 });

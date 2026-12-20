@@ -28,6 +28,13 @@ export async function gatherSite(site, fetchText) {
   return { ...blank(site, root.status), image: meta.image, versions: Object.fromEntries(versions) };
 }
 
+// An entry's own "image" wins over the one its site shares: for a client site whose live picture we cannot
+// change, the picture comes from its repository instead.
+export function withOwnPictures(records, entries) {
+  const own = new Map(entries.filter((entry) => entry.image && records[entry.id]).map((entry) => [entry.id, entry.image]));
+  return Object.fromEntries(Object.entries(records).map(([id, record]) => [id, own.has(id) ? { ...record, image: own.get(id) } : record]));
+}
+
 export function settle(site, result, previous) {
   if (!(result instanceof Error)) return result;
   return previous ? { ...previous, stale: true } : blank(site, 0);

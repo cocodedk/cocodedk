@@ -66,6 +66,8 @@ cocodedk/
 - The English page is the Danish partials with their words swapped at build time: `scripts/english/words.json` pairs each
   Danish phrase with its English one, and the catalogue takes its words from `readme/copy.en.json`. Change a Danish
   phrase, change its pair; `tests/english.test.js` fails on a pair no partial uses and on Danish left on the English page
+- An entry's own `"image"` (a picture address) wins over the one its site shares: for a client site whose live picture
+  cannot be changed, the picture comes from its repository (Nick Autoteknik)
 - No third-party requests from the page: fonts, scripts and styles are all served from cocode.dk
 - WebMCP (`js/webmcp.js`) offers six tools to an AI agent in the visitor's browser: `list_works`, `get_services`,
   `get_about`, `get_contact`, `go_to_section`, `draft_inquiry`. They answer from the page itself through `js/page-facts.js`, so the
