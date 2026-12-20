@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Blaak Dental">
+<title>Blaak Dental</title>
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .42 0 0 0 0 .33 0 0 0 0 .2 0 0 0 .11 0"/></filter></defs>
+<rect width="1200" height="630" fill="#1D2130"/>
+<rect width="1200" height="630" filter="url(#grain)"/>
+<rect x="30" y="30" width="1140" height="570" fill="none" stroke="#F6EFE0" stroke-width="3" stroke-opacity=".45"/>
+<rect x="44" y="44" width="1112" height="542" fill="none" stroke="#F6EFE0" stroke-width="1.5" stroke-opacity=".45"/>
+<g transform="translate(600 315) scale(1.22) translate(-300 -200)"><rect x="90" y="56" width="420" height="290" rx="14" fill="#F6EFE0"/><g transform="translate(12 -12)"><rect x="90" y="56" width="420" height="290" rx="14" fill="none" stroke="#F6EFE0" stroke-width="5" stroke-opacity=".75" stroke-linejoin="round"/></g>
+<circle cx="120" cy="84" r="7" fill="#C9705B"/><circle cx="142" cy="84" r="7" fill="#E8A63A"/>
+<rect x="170" y="76" width="300" height="16" rx="8" fill="#1D2130" opacity=".12"/>
+<rect x="116" y="120" width="170" height="196" rx="4" fill="#C9705B"/><circle cx="246" cy="160" r="18" fill="#E8A63A"/>
+<path d="M312 142h150" fill="none" stroke="#1D2130" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8"/>
+<path d="M312 186h170M312 214h150M312 242h170M312 270h110" fill="none" stroke="#1D2130" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".3"/></g>
+</svg>
