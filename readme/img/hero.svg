@@ -87,7 +87,7 @@
     <g class="e-a"><g clip-path="url(#lp-left)"><circle class="e-lens" cx="350" cy="300" r="118" fill="#EBB9A3"/></g></g>
     <circle class="e-b" cx="357" cy="293" r="118" fill="none" stroke="#1D2130" stroke-width="2"/>
   </symbol>
-  <symbol id="art-comic" viewBox="0 0 600 600"><rect width="600" height="600" fill="#D9733B"/><rect x="170" y="112" width="283" height="400" fill="#1D2130" opacity=".3"/><image href="/images/works/unjudgeable-cover.webp" x="158" y="100" width="283" height="400" preserveAspectRatio="xMidYMid slice"/></symbol></defs>
+  <symbol id="art-comic" viewBox="0 0 600 600"><rect width="600" height="600" fill="#D9733B"/><rect x="170" y="112" width="283" height="400" fill="#1D2130" opacity=".3"/><image href="/images/unjudgeable-cover.webp" x="158" y="100" width="283" height="400" preserveAspectRatio="xMidYMid slice"/></symbol></defs>
 <rect width="1600" height="720" fill="#ECE2CF"/>
 <rect width="1600" height="720" filter="url(#grain)"/>
 <text class="mark" x="96" y="128">cocode.dk</text>
