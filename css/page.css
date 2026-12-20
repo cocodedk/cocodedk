@@ -82,7 +82,7 @@ figcaption.sc{margin-top:12px}
 .index__link,.index__get{font-size:1rem;font-weight:500;display:inline-flex;align-items:center;min-height:32px;justify-self:start;align-self:start}
 .index__link{margin-top:6px}
 .index__link::after{content:"";position:absolute;inset:0}
-.index__get{position:relative;z-index:1}
+.index__get{position:relative;z-index:1;font-size:.9375rem;font-weight:400;color:var(--ink-2)}
 
 /* services */
 .services{margin:0}

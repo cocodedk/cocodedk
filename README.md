@@ -94,7 +94,7 @@
 <a href="https://outlook-webmcp.cocode.dk/"><b>Outlook WebMCP</b></a> · Gives your AI agent tools for Outlook in the browser. It never sends mail.</p>
 
 <p align="center"><b>Small tools</b><br>
-<a href="https://guard.cocode.dk"><b>Cocode Guard</b></a> · A small box by the router. Blocks bad sites and ads, and warns you about new devices and fake routers. 2,995 DKK installed.<br>
+<a href="https://guard.cocode.dk"><b>Cocode Guard</b></a> · A small box by the router that keeps bad sites and ads out of the home. 2,995 DKK installed.<br>
 <a href="https://png2svg.cocode.dk/"><b>png2svg</b></a> · Turns pictures into sharp vector graphics.<br>
 <a href="https://usb.cocode.dk/"><b>USB Formatter</b></a> · Wipes and formats a USB stick, with guards against accidents.<br>
 <a href="https://github.com/cocodedk/overlay-killer"><b>Overlay Killer</b></a> · Removes pop-ups that block the page. For Chrome and Firefox.<br>

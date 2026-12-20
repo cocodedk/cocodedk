@@ -27,7 +27,7 @@
     "Kundeprojekter": "Client projects"
   },
   "works": {
-    "Cocode Guard": { "line": "A small box by the router. Blocks bad sites and ads, and warns you about new devices and fake routers. 2,995 DKK installed." },
+    "Cocode Guard": { "line": "A small box by the router that keeps bad sites and ads out of the home. 2,995 DKK installed." },
     "Weather": { "line": "The weather anywhere. Look up a city or let the phone find you, and see if the bike stays home today." },
     "Metrologist": { "line": "Estimate the size of a wall, door or window from one photo. Put a printed reference stick of known size against it and mark the corners." },
     "SwanReady": { "line": "My own AI agent for manufacturers who want the Nordic Swan Ecolabel. It goes through the requirements with you, one at a time." },

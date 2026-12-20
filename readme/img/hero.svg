@@ -9,7 +9,7 @@
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
 <defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .42 0 0 0 0 .33 0 0 0 0 .2 0 0 0 .11 0"/></filter><filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#3A2E17" flood-opacity=".22"/></filter><defs>
     <!-- the catalogue shows each site's own picture in ink and paper, so the collection reads as one -->
-    <filter id="duo" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues=".114 .965"/><feFuncG type="table" tableValues=".129 .937"/><feFuncB type="table" tableValues=".188 .878"/></feComponentTransfer></filter>
+    <filter id="duo" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues=".114 .199 .880 .965"/><feFuncG type="table" tableValues=".129 .210 .856 .937"/><feFuncB type="table" tableValues=".188 .257 .809 .878"/></feComponentTransfer></filter>
     <pattern id="ticks" width="40" height="20" patternUnits="userSpaceOnUse"><path d="M0 .5H13" stroke="#1D2130" stroke-width="2"/></pattern>
     <pattern id="ticks-long" width="40" height="100" patternUnits="userSpaceOnUse"><path d="M0 .5H24" stroke="#1D2130" stroke-width="2.5"/></pattern>
     <clipPath id="lp-left"><circle cx="250" cy="300" r="118"/></clipPath>
