@@ -926,6 +926,24 @@
       }
     }
   },
+  "roitankerne": {
+    "image": "https://roitankerne.dk/images/og.jpg",
+    "repo": null,
+    "status": 200,
+    "url": "https://roitankerne.dk",
+    "versions": {
+      "da": {
+        "description": "Et trygt sted til tanker, trivsel og nærvær. Samtaler for unge og forældrevejledning. Gratis opstartssamtale.",
+        "title": "Ro i Tankerne – Samtaler for unge",
+        "url": "https://roitankerne.dk"
+      },
+      "fa": {
+        "description": "جایی امن برای فکرها، حال خوب و حضور در لحظه. گفت‌وگو برای نوجوانان و جوانان و راهنمایی والدین، به فارسی یا دانمارکی. گفت‌وگوی آشنایی رایگان.",
+        "title": "Ro i Tankerne – گفت‌وگو برای نوجوانان و جوانان",
+        "url": "https://roitankerne.dk/fa/"
+      }
+    }
+  },
   "sandbox": {
     "image": "https://sandbox.cocode.dk/og.png",
     "repo": "agent-sandboxing",
