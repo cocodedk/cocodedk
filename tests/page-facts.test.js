@@ -59,7 +59,7 @@ describe('what the page says about itself', () => {
   });
 
   test('should say so when a work has no site of its own', () => {
-    expect(work('Unity Foundation').url).toBeNull();
+    expect(work('MCP-servere').url).toBeNull();
   });
 
   test('should not offer an on-page jump as a work\'s site', () => {
