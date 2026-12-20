@@ -38,7 +38,7 @@
   .featured__head{padding-bottom:72px}
   .scene__inner{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding-block:96px 104px}
   .scene__art{grid-column:1/8;grid-row:1}
-  .scene__text{grid-column:8/13;grid-row:1;padding:0 0 6px var(--gap)}
+  .scene__text{grid-column:8/13;grid-row:1;padding:0 0 6px var(--gap);justify-content:center}
   .scene--flip .scene__art{grid-column:6/13}
   .scene--flip .scene__text{grid-column:1/6;padding:0 var(--gap) 6px 0}
   .plate svg{aspect-ratio:1}

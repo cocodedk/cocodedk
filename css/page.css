@@ -37,7 +37,7 @@ figcaption.sc{margin-top:12px}
 .scene__art{margin:0;min-width:0;min-height:0}
 .plate svg{width:100%;height:auto;aspect-ratio:1}
 .scene__text{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
-.scene__meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;width:100%;margin-bottom:auto}
+.scene__meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;width:100%;margin-bottom:40px}
 .scene__no{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1;color:var(--accent);white-space:nowrap}
 .scene__dots{flex:1;min-width:16px;border-bottom:2px dotted currentColor;opacity:.4;transform:translateY(-4px)}
 .scene__title{font-size:clamp(2.5rem,11vw,3.4rem);line-height:1.02;letter-spacing:-.012em;margin:14px 0 10px;text-wrap:balance}
