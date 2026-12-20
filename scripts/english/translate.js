@@ -31,8 +31,7 @@ function translateCatalogue(html, copy) {
     .replace(/<span class="index__name">([^<]*)<\/span><span class="index__desc">[^<]*<\/span>/g, (_, da) => {
       const words = english(copy.works, 'work', unesc(da));
       return `<span class="index__name">${esc(words.name || unesc(da))}</span><span class="index__desc">${esc(words.line)}</span>`;
-    })
-    .replace(/Se resten af kataloget \((\d+) værk(?:er)?\)/, (_, n) => `See the rest of the catalogue (${n} ${n === '1' ? 'work' : 'works'})`));
+    }));
 }
 
 /** The English partials: every Danish one translated, the catalogue from the README's English copy. */

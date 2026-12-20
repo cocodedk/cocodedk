@@ -2,7 +2,7 @@
 // words, the groups and the order come from data/catalogue.json; the address and the picture of a
 // card come from the site. The download blocks that cocode-apps keeps between markers are carried over.
 import { esc } from '../readme/svg.js';
-import { LINK_WORDS, LINK_WORDS_DEFAULT, MORE_ID, MORE_WORDS, PICTURE, picturePath } from './paths.js';
+import { CODE_HOST, LINK_WORDS, LINK_WORDS_DEFAULT, PICTURE, picturePath } from './paths.js';
 
 const HEAD = `  <section class="section section--ruled" id="katalog" aria-labelledby="h-katalog">
     <div class="wrap">
@@ -34,34 +34,26 @@ export function shownEntries({ catalogue, sites }) {
 function card(entry, site, kept) {
   const url = entry.url || site?.url;
   const picture = `<img class="index__pic${entry.picture === 'house' ? ' index__pic--house' : ''}" src="${esc(picturePath(entry))}" width="${PICTURE.width}" height="${PICTURE.height}" loading="lazy" decoding="async" alt="">`;
-  const link = url ? `<a class="index__link" href="${esc(url)}">${esc(LINK_WORDS[entry.group] ?? LINK_WORDS_DEFAULT)}</a>` : '';
+  const link = url ? `<a class="index__link" href="${esc(url)}">${esc((!url.startsWith(CODE_HOST) && LINK_WORDS[entry.group]) || LINK_WORDS_DEFAULT)}</a>` : '';
   const get = entry.get ? marked(entry.get, kept.get(entry.get)) : '';
   return `            <li>${picture}<span class="index__name">${esc(entry.name)}</span><span class="index__desc">${esc(entry.line)}</span>${link}${get}</li>`;
 }
 
-const section = ({ id, title }, cards, suffix = '') => [
-  `        <section class="index__group" aria-labelledby="g-${esc(id)}${suffix}">`,
-  `          <h3 id="g-${esc(id)}${suffix}">${esc(title)}</h3>`,
+const section = ({ id, title }, cards) => [
+  `        <section class="index__group" aria-labelledby="g-${esc(id)}">`,
+  `          <h3 id="g-${esc(id)}">${esc(title)}</h3>`,
   '          <ul class="index__list">',
   ...cards,
   '          </ul>',
   '        </section>',
 ].join('\n');
 
-// One section per group that has cards among these entries, in the order of the group list.
-const sections = (catalogue, entries, sites, kept, suffix) => catalogue.groups
-  .map((group) => [group, entries.filter((entry) => entry.group === group.id)])
-  .filter(([, cards]) => cards.length > 0)
-  .map(([group, cards]) => section(group, cards.map((entry) => card(entry, sites[entry.id], kept)), suffix));
-
-/** The whole partial: the picked works of each group, then the rest behind one button. */
+/** The whole partial: one section per group that has cards, in the order of the group list. */
 export function renderCatalogue({ catalogue, sites, kept = new Map() }) {
   const shown = shownEntries({ catalogue, sites });
-  const rest = shown.filter((entry) => !entry.front);
-  const more = rest.length > 0 ? [
-    `        <details class="index__more"><summary class="btn index__open">${esc(MORE_WORDS(rest.length))}</summary>`,
-    ...sections(catalogue, rest, sites, kept, `-${MORE_ID}`),
-    '        </details>',
-  ] : [];
-  return [HEAD, ...sections(catalogue, shown.filter((entry) => entry.front), sites, kept, ''), ...more, TAIL].join('\n');
+  const sections = catalogue.groups
+    .map((group) => [group, shown.filter((entry) => entry.group === group.id)])
+    .filter(([, entries]) => entries.length > 0)
+    .map(([group, entries]) => section(group, entries.map((entry) => card(entry, sites[entry.id], kept))));
+  return [HEAD, ...sections, TAIL].join('\n');
 }

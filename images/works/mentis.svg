@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Mentis">
+<title>Mentis</title>
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .42 0 0 0 0 .33 0 0 0 0 .2 0 0 0 .11 0"/></filter></defs>
+<rect width="1200" height="630" fill="#1D2130"/>
+<rect width="1200" height="630" filter="url(#grain)"/>
+<rect x="30" y="30" width="1140" height="570" fill="none" stroke="#F6EFE0" stroke-width="3" stroke-opacity=".45"/>
+<rect x="44" y="44" width="1112" height="542" fill="none" stroke="#F6EFE0" stroke-width="1.5" stroke-opacity=".45"/>
+<g transform="translate(600 315) scale(1.22) translate(-300 -200)"><g transform="translate(-17 36)"><path d="M190 240L96 206 108 230 84 240 108 252 98 274 196 262Z" fill="#F6EFE0"/><g transform="translate(12 -12)"><path d="M190 240L96 206 108 230 84 240 108 252 98 274 196 262Z" fill="none" stroke="#F6EFE0" stroke-width="5" stroke-opacity=".75" stroke-linejoin="round"/></g><path d="M178 246C222 206 296 196 356 186C374 154 410 136 438 148C454 156 460 168 458 180L486 190 456 198C442 228 402 254 340 262C278 270 220 266 178 246Z" fill="#F6EFE0"/><g transform="translate(12 -12)"><path d="M178 246C222 206 296 196 356 186C374 154 410 136 438 148C454 156 460 168 458 180L486 190 456 198C442 228 402 254 340 262C278 270 220 266 178 246Z" fill="none" stroke="#F6EFE0" stroke-width="5" stroke-opacity=".75" stroke-linejoin="round"/></g>
+<path d="M354 192C356 128 304 70 206 44C214 96 232 152 282 200Z" fill="#F6EFE0"/><g transform="translate(12 -12)"><path d="M354 192C356 128 304 70 206 44C214 96 232 152 282 200Z" fill="none" stroke="#F6EFE0" stroke-width="5" stroke-opacity=".75" stroke-linejoin="round"/></g><path d="M226 70C246 74 262 82 276 92M236 108C254 110 270 116 284 126M252 146C266 148 280 152 292 160" fill="none" stroke="#1D2130" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".22"/>
+<path d="M478 196C500 212 522 238 540 272" fill="none" stroke="#E8A63A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<g fill="#E8A63A"><ellipse cx="494" cy="210" rx="20" ry="8" transform="rotate(-30 494 210)"/><ellipse cx="500" cy="236" rx="20" ry="8" transform="rotate(56 500 236)"/><ellipse cx="520" cy="226" rx="20" ry="8" transform="rotate(-24 520 226)"/><ellipse cx="522" cy="258" rx="20" ry="8" transform="rotate(64 522 258)"/><ellipse cx="544" cy="254" rx="20" ry="8" transform="rotate(-14 544 254)"/></g><circle cx="536" cy="282" r="9" fill="#C9705B"/>
+<circle cx="436" cy="166" r="5" fill="#1D2130"/></g></g>
+</svg>

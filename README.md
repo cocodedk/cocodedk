@@ -44,12 +44,12 @@
 <p align="center"><b>For the TV in the living room</b><br>
 <a href="https://tv-vejr.cocode.dk/"><b>Copenhagen Weather</b></a> · The weather on the big screen.<br>
 <a href="https://nightgallery.cocode.dk/"><b>Night Gallery</b></a> · A gallery for the living room.<br>
-<a href="https://breakout.cocode.dk/"><b>Breakout</b></a> · The classic arcade game, with a UFO behind the wall.</p>
+<a href="https://breakout.cocode.dk/"><b>Breakout</b></a> · The classic arcade game, with a UFO behind the wall.<br>
+<a href="https://github.com/cocodedk/party-games"><b>Party Games</b></a> · Light party games on the TV, played from your phones.</p>
 
 <p align="center"><b>Games in the browser</b><br>
-<a href="https://dune.cocode.dk/"><b>Saltglass</b></a> · A strategy game on the floor of a dried-up sea.<br>
-<a href="https://persepolis.cocode.dk/"><b>Pārsa</b></a> · Walk through Persepolis in the spring of 330 BCE, just before the city burned.<br>
 <a href="https://7kasif.cocode.dk/"><b>7kasif</b></a> · A card game for several players, with its own tournament app.<br>
+<a href="https://dune.cocode.dk/"><b>Saltglass</b></a> · A strategy game on the floor of a dried-up sea.<br>
 <a href="https://tiefighter.cocode.dk/"><b>TIE Fighter</b></a> · A 3D game in the browser.<br>
 <a href="https://tetris.cocode.dk/"><b>Tetris</b></a> · The classic block game in the browser.<br>
 <a href="https://wonderland.cocode.dk/"><b>Zombie Panic in Wonderland</b></a> · A 3D game where you hold the road against the zombies.<br>
@@ -57,19 +57,20 @@
 <a href="https://barrage.cocode.dk/"><b>Barrage</b></a> · Artillery across 15 battlefields, where every crater stays.<br>
 <a href="https://invaders.cocode.dk/"><b>Invaders</b></a> · Shoot down aliens across 18 worlds, and get a movie trailer of your run.<br>
 <a href="https://persia.cocode.dk/"><b>Persia</b></a> · A shooter with angry animals, where you hear each animal's name in Persian.<br>
-<a href="https://glasswing.cocode.dk/"><b>Glasswing</b></a> · Dragonflies in the reeds. Zoom in close on one of them.</p>
+<a href="https://persepolis.cocode.dk/"><b>Pārsa</b></a> · Walk through Persepolis in the spring of 330 BCE, just before the city burned.<br>
+<a href="https://glasswing.cocode.dk/"><b>Glasswing</b></a> · Dragonflies in the reeds. Zoom in close on one of them.<br>
+<a href="https://github.com/cocodedk/card-game"><b>Card Game</b></a> · A card game for several players, live over the web.</p>
 
 <p align="center"><b>Learn a language</b><br>
-<a href="https://dip.cocode.dk/"><b>Prøveklar</b></a> · Practise for the Danish citizenship test with 13 real exams from 2020 to 2026.<br>
 <a href="https://persisk.cocode.dk/"><b>Danish-Persian</b></a> · Language lessons on the web.<br>
 <a href="https://japansk.cocode.dk/"><b>Danish-Japanese</b></a> · Language lessons on the web.<br>
 <a href="https://hej.cocode.dk/"><b>Hej</b></a> · Danish for English speakers. Learn to hear it and say it.<br>
+<a href="https://dip.cocode.dk/"><b>Prøveklar</b></a> · Practise for the Danish citizenship test with 13 real exams from 2020 to 2026.<br>
 <a href="https://transliterate.cocode.dk/"><b>Babak Transliterate</b></a> · Type Persian in ordinary letters, and AI turns it into Persian script. For Chrome.</p>
 
 <p align="center"><b>AI tools</b><br>
-<a href="https://svg.cocode.dk/"><b>SVG Benchmark</b></a> · Five open AI models draw hands and faces. See the drawings and how long each model took.<br>
-<a href="https://fits.dk"><b>FITS.DK</b></a> · Helps businesses write their IT security policies with AI. More than 3,000 hours of work.<br>
 <a href="https://jev-bench.cocode.dk/"><b>Jev Bench</b></a> · Measures how fast and how accurately AI models sort, and compares them.<br>
+<a href="https://svg.cocode.dk/"><b>SVG Benchmark</b></a> · Five open AI models draw hands and faces. See the drawings and how long each model took.<br>
 <a href="https://graph-loop.cocode.dk"><b>graph-loop</b></a> · AI agents that work on programming tasks without continuous supervision.<br>
 <a href="https://rag.cocode.dk/"><b>zjm-rag</b></a> · Finds the file with the answer and answers from it.<br>
 <b>MCP servers</b> · Give an AI access to calendars, tasks and memory.<br>
@@ -88,6 +89,7 @@
 <a href="https://pdf2speech.cocode.dk/"><b>pdf2speech</b></a> · Turns books and PDFs into audiobooks, offline.<br>
 <a href="https://whisperframe.cocode.dk/"><b>WhisperFrame</b></a> · Transcribes the speech in a video and pulls frames out of it.<br>
 <a href="https://github.com/cocodedk/tmux-zipper"><b>tmux-zipper</b></a> · Shortcuts as a news ticker above the Claude Code prompt.<br>
+<a href="https://fits.dk"><b>FITS.DK</b></a> · Helps businesses write their IT security policies with AI. More than 3,000 hours of work.<br>
 <a href="https://advisor.cocode.dk/"><b>advisor-hierarchy</b></a> · The strongest AI makes the plan, and cheaper models do the work.<br>
 <a href="https://job-jagger.cocode.dk/"><b>job-jagger</b></a> · Job hunting with AI: a CV and a cover letter for each posting, and a better LinkedIn profile.<br>
 <a href="https://linkedin-editor.cocode.dk/"><b>LinkedIn Profile Editor</b></a> · Lets an AI edit your LinkedIn profile for you.<br>
@@ -107,7 +109,9 @@
 <a href="https://x-cleaner.cocode.dk/"><b>x-cleaner</b></a> · Deletes your own replies on X, slowly and from your own computer.<br>
 <a href="https://in-optimizer.cocode.dk/"><b>in-optimizer</b></a> · Deletes your own comments on LinkedIn, one at a time.<br>
 <a href="https://cv.cocode.dk/"><b>CV Generator</b></a> · Make a good-looking CV with help from AI, and pick from several templates.<br>
-<a href="https://time.cocode.dk/"><b>Time</b></a> · Fact-checked notes on calendars, clocks and time, in English and Persian.</p>
+<a href="https://time.cocode.dk/"><b>Time</b></a> · Fact-checked notes on calendars, clocks and time, in English and Persian.<br>
+<a href="https://github.com/cocodedk/cv-pro"><b>CV Pro</b></a> · Write your CV together with an AI.<br>
+<a href="https://github.com/cocodedk/cocode-apps"><b>Cocode Apps</b></a> · Keeps all my Android apps to the same standard.</p>
 
 <p align="center"><b>Client projects</b><br>
 <a href="https://klinikvenus.dk"><b>Venus Høreklinik</b></a> · Hearing aids and hearing tests in central Copenhagen.<br>
@@ -115,7 +119,8 @@
 <a href="https://lpterapi.dk"><b>LP Terapi</b></a> · Couples therapy in Roskilde, Slagelse and online.<br>
 <a href="https://nick-autoteknik.dk"><b>Nick Autoteknik</b></a> · A car repair shop in Rødovre.<br>
 <b>Klinik for Manuel Terapi</b> · A website for a clinic.<br>
-<b>Unity Foundation</b> · A website for a charity.</p>
+<b>Unity Foundation</b> · A website for a charity.<br>
+<a href="https://cocodedk.github.io/mentis/"><b>Mentis</b></a> · A proposal for a new website for a clinic.</p>
 
 <br>
 
