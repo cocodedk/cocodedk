@@ -33,7 +33,7 @@ export function shownEntries({ catalogue, sites }) {
 
 function card(entry, site, kept) {
   const url = entry.url || site?.url;
-  const picture = `<img class="index__pic" src="${esc(picturePath(entry))}" width="${PICTURE.width}" height="${PICTURE.height}" loading="lazy" decoding="async" alt="">`;
+  const picture = `<img class="index__pic${entry.picture === 'house' ? ' index__pic--house' : ''}" src="${esc(picturePath(entry))}" width="${PICTURE.width}" height="${PICTURE.height}" loading="lazy" decoding="async" alt="">`;
   const link = url ? `<a class="index__link" href="${esc(url)}">${esc(LINK_WORDS[entry.group] ?? LINK_WORDS_DEFAULT)}</a>` : '';
   const get = entry.get ? marked(entry.get, kept.get(entry.get)) : '';
   return `            <li>${picture}<span class="index__name">${esc(entry.name)}</span><span class="index__desc">${esc(entry.line)}</span>${link}${get}</li>`;

@@ -79,6 +79,11 @@ describe('rendering the catalogue', () => {
     expect(cardOf(render(), 'Tetris').querySelector('a.index__link').textContent).toBe('Se projektet');
   });
 
+  test('should mark a house-drawn picture, which keeps its own colours', () => {
+    const house = { ...entries[0], picture: 'house' };
+    expect(page(renderCatalogue({ ...withEntries([house]), kept })).querySelector('.index__pic').classList.contains('index__pic--house')).toBe(true);
+  });
+
   test('should invite to play a game instead of showing its address', () => {
     const games = { groups: [{ id: 'spil', title: 'Spil i browseren', ink: 'saffron' }], entries: [{ ...entries[0], group: 'spil' }] };
     expect(page(renderCatalogue({ catalogue: games, sites, kept })).querySelector('a.index__link').textContent).toBe('Prøv spillet');
