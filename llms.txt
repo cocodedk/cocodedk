@@ -4,7 +4,7 @@
 
 Babak has built software for more than 25 years. Today most of his work is about AI: he advises on it and he builds with it. Much of what is on the site was made with the same AI tools he recommends to clients, so his advice comes from practice. Clients always talk to him directly; there is no sales team. He works in Danish, English and Persian.
 
-The site is a single page in Danish (an English version is planned). It has five parts: selected works, the rest of the catalogue, services, an about section and contact. Every app, game, site and tool listed below is his own work. Most of the apps are free and open source, and many run offline with no account or tracking. Client work also includes websites for Klinik for Manuel Terapi and for a charity, Unity Foundation, which are not linked from the site.
+The site is one page in Danish, with the same page in English at https://cocode.dk/en.html. It has five parts: selected works, the rest of the catalogue, services, an about section and contact. Every app, game, site and tool listed below is his own work. Most of the apps are free and open source, and many run offline with no account or tracking. Client work also includes websites for Klinik for Manuel Terapi and for a charity, Unity Foundation, which are not linked from the site.
 
 Babak publishes his Android apps on F-Droid, the app store for free and open-source Android software. Battleship, Chess Puzzles and LifeMeter are on F-Droid now. Weather, TMS Measurement, Link QR Wallet, Parvaz, BabakPlayer, BabakCast and Jalali Persian Calendar are in F-Droid's review queue.
 
@@ -12,11 +12,11 @@ To start a project, write or call with a short description of what you need. Bab
 
 AI agents running in the visitor's browser can use the page's WebMCP tools (`document.modelContext`), which answer from the page itself:
 
-- `list_works` (optional `featured_only`): every work on the site, with name, kind, a one-line Danish description and its link.
-- `get_services`: the three services, in Babak's own Danish words.
+- `list_works` (optional `featured_only`): every work on the site, with name, kind, a one-line description in the page's language and its link.
+- `get_services`: the three services, in Babak's own words, in the page's language.
 - `get_about`: who he is, how long he has worked, why he recommends what he does, his city and languages.
 - `get_contact`: e-mail, phone and LinkedIn.
-- `go_to_section` (`place`): scrolls to a section (`vaerker`, `katalog`, `ydelser`, `om`, `kontakt`) or a featured work (`weather`, `metrologist`, `swanready`, `parvaz`, `claude-email`, `lpterapi`).
+- `go_to_section` (`place`): scrolls to a section (`vaerker`, `katalog`, `ydelser`, `om`, `kontakt`) or a featured work (`weather`, `metrologist`, `swanready`, `parvaz`, `claude-email`, `lpterapi`, `unjudgeable`).
 - `draft_inquiry` (`message` up to 1500 characters, optional `subject` up to 120): opens the visitor's mail app with a message to Babak already written. Nothing is sent until the visitor presses send.
 
 ## Services
