@@ -106,7 +106,7 @@ describe('WebMCP', () => {
   test('should narrow list_works to the featured ones on request', async () => {
     const reg = registry(); put(document, reg);
     const tool = await start(reg);
-    expect((await tool('list_works').execute({ featured_only: true })).works).toHaveLength(7);
+    expect((await tool('list_works').execute({ featured_only: true })).works).toHaveLength(document.querySelectorAll('.scene').length);
   });
 
   test('should scroll to a place that exists', async () => {

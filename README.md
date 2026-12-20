@@ -10,13 +10,12 @@
 <p align="center"><i>The things I'm most glad I made.</i></p>
 
 <p align="center">
-<a href="https://guard.cocode.dk"><img src="readme/img/work-cocode-guard.svg" width="400" alt="No. 1, Cocode Guard. My own product. A small box by the router. Blocks bad sites and ads, and warns you about new devices and fake routers. 2,995 DKK installed."></a>
+<a href="https://sr.cocode.dk"><img src="readme/img/work-swanready.svg" width="400" alt="No. 1, SwanReady. My own product. My own AI agent for manufacturers who want the Nordic Swan Ecolabel. It goes through the requirements with you, one at a time."></a>
 <a href="https://weather.cocode.dk"><img src="readme/img/work-weather.svg" width="400" alt="No. 2, Weather. Android app. The weather anywhere. Look up a city or let the phone find you, and see if the bike stays home today."></a>
 <a href="https://measure.cocode.dk"><img src="readme/img/work-metrologist.svg" width="400" alt="No. 3, Metrologist. Android app. Estimate the size of a wall, door or window from one photo. Put a printed reference stick of known size against it and mark the corners."></a>
-<a href="https://sr.cocode.dk"><img src="readme/img/work-swanready.svg" width="400" alt="No. 4, SwanReady. My own product. My own AI agent for manufacturers who want the Nordic Swan Ecolabel. It goes through the requirements with you, one at a time."></a>
-<a href="https://parvaz.cocode.dk"><img src="readme/img/work-parvaz.svg" width="400" alt="No. 5, Parvaz. Android app. Parvaz means flight in Persian. The app gives people in Iran a way around the censorship."></a>
-<a href="mailto:bb@cocode.dk?subject=claude-email"><img src="readme/img/work-claude-email.svg" width="400" alt="No. 6, claude-email. AI tool. I send an email with a task. An AI agent does the work and replies when it's done."></a>
-<a href="https://lpterapi.dk"><img src="readme/img/work-lpterapi-dk.svg" width="400" alt="No. 7, lpterapi.dk. Client project. A website for a couples therapist. Calm and simple, so the first step is easier to take."></a>
+<a href="https://parvaz.cocode.dk"><img src="readme/img/work-parvaz.svg" width="400" alt="No. 4, Parvaz. Android app. Parvaz means flight in Persian. The app gives people in Iran a way around the censorship."></a>
+<a href="mailto:bb@cocode.dk?subject=claude-email"><img src="readme/img/work-claude-email.svg" width="400" alt="No. 5, claude-email. AI tool. I send an email with a task. An AI agent does the work and replies when it's done."></a>
+<a href="https://lpterapi.dk"><img src="readme/img/work-lpterapi-dk.svg" width="400" alt="No. 6, lpterapi.dk. Client project. A website for a couples therapist. Calm and simple, so the first step is easier to take."></a>
 </p>
 
 <br>
@@ -94,6 +93,7 @@
 <a href="https://outlook-webmcp.cocode.dk/"><b>Outlook WebMCP</b></a> · Gives your AI agent tools for Outlook in the browser. It never sends mail.</p>
 
 <p align="center"><b>Small tools</b><br>
+<a href="https://guard.cocode.dk"><b>Cocode Guard</b></a> · A small box by the router. Blocks bad sites and ads, and warns you about new devices and fake routers. 2,995 DKK installed.<br>
 <a href="https://png2svg.cocode.dk/"><b>png2svg</b></a> · Turns pictures into sharp vector graphics.<br>
 <a href="https://usb.cocode.dk/"><b>USB Formatter</b></a> · Wipes and formats a USB stick, with guards against accidents.<br>
 <a href="https://github.com/cocodedk/overlay-killer"><b>Overlay Killer</b></a> · Removes pop-ups that block the page. For Chrome and Firefox.<br>
