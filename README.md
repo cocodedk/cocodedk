@@ -45,7 +45,7 @@
 <a href="https://tv-vejr.cocode.dk/"><b>Copenhagen Weather</b></a> · The weather on the big screen.<br>
 <a href="https://nightgallery.cocode.dk/"><b>Night Gallery</b></a> · A gallery for the living room.<br>
 <a href="https://breakout.cocode.dk/"><b>Breakout</b></a> · The classic arcade game, with a UFO behind the wall.<br>
-<a href="https://github.com/cocodedk/party-games"><b>Party Games</b></a> · Light party games on the TV, played from your phones.</p>
+<a href="https://github.com/cocodedk/party-games"><b>Party Games</b></a> · Pong on the TV for the whole party, with the phones as bats.</p>
 
 <p align="center"><b>Games in the browser</b><br>
 <a href="https://7kasif.cocode.dk/"><b>7kasif</b></a> · A card game for several players, with its own tournament app.<br>
@@ -118,8 +118,8 @@
 <a href="https://roitankerne.dk"><b>Ro i Tankerne</b></a> · Conversations for young people and guidance for parents.<br>
 <a href="https://lpterapi.dk"><b>LP Terapi</b></a> · Couples therapy in Roskilde, Slagelse and online.<br>
 <a href="https://nick-autoteknik.dk"><b>Nick Autoteknik</b></a> · A car repair shop in Rødovre.<br>
-<b>Klinik for Manuel Terapi</b> · A website for a clinic.<br>
-<b>Unity Foundation</b> · A website for a charity.<br>
+<a href="https://cocodedk.github.io/klinik-for-manuel-terapi/"><b>Klinik for Manuel Terapi</b></a> · A website for a clinic.<br>
+<a href="https://github.com/cocodedk/unity-foundation"><b>Unity Foundation</b></a> · A website for a charity.<br>
 <a href="https://cocodedk.github.io/mentis/"><b>Mentis</b></a> · A proposal for a new website for a clinic.</p>
 
 <br>
