@@ -2,7 +2,7 @@
 // words, the groups and the order come from data/catalogue.json; the address and the picture of a
 // card come from the site. The download blocks that cocode-apps keeps between markers are carried over.
 import { esc } from '../readme/svg.js';
-import { PICTURE, picturePath } from './paths.js';
+import { LINK_WORDS, LINK_WORDS_DEFAULT, PICTURE, picturePath } from './paths.js';
 
 const HEAD = `  <section class="section section--ruled" id="katalog" aria-labelledby="h-katalog">
     <div class="wrap">
@@ -18,7 +18,6 @@ const TAIL = `      </div>
 
 const PAIR = /<!-- cocode-apps:get-([^\s:]+):start -->([\s\S]*?)<!-- cocode-apps:get-\1:end -->/g;
 const marked = (id, text = '') => `<!-- cocode-apps:get-${id}:start -->${text}<!-- cocode-apps:get-${id}:end -->`;
-const address = (url) => url.replace(/^[a-z][a-z\d+.-]*:\/\//i, '').replace(/\/+$/, '');
 
 export const isHidden = (entry) => Boolean(entry.hidden);
 
@@ -35,7 +34,7 @@ export function shownEntries({ catalogue, sites }) {
 function card(entry, site, kept) {
   const url = entry.url || site?.url;
   const picture = `<img class="index__pic" src="${esc(picturePath(entry))}" width="${PICTURE.width}" height="${PICTURE.height}" loading="lazy" decoding="async" alt="">`;
-  const link = url ? `<a class="index__link" href="${esc(url)}">${esc(address(url))}</a>` : '';
+  const link = url ? `<a class="index__link" href="${esc(url)}">${esc(LINK_WORDS[entry.group] ?? LINK_WORDS_DEFAULT)}</a>` : '';
   const get = entry.get ? marked(entry.get, kept.get(entry.get)) : '';
   return `            <li>${picture}<span class="index__name">${esc(entry.name)}</span><span class="index__desc">${esc(entry.line)}</span>${link}${get}</li>`;
 }

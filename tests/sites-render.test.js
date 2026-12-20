@@ -75,13 +75,13 @@ describe('rendering the catalogue', () => {
     expect(page(renderCatalogue({ ...withEntries([own]), kept })).querySelector('a.index__link').getAttribute('href')).toBe('https://example.org/tetris');
   });
 
-  test('should show the address without scheme or trailing slash', () => {
-    expect(cardOf(render(), 'Tetris').querySelector('a.index__link').textContent).toBe('tetris.cocode.dk');
+  test('should call the link of a work outside the named groups "Se projektet"', () => {
+    expect(cardOf(render(), 'Tetris').querySelector('a.index__link').textContent).toBe('Se projektet');
   });
 
-  test('should keep the path of an address', () => {
-    const own = { ...entries[0], url: 'https://github.com/cocodedk/tmux-zipper/' };
-    expect(page(renderCatalogue({ ...withEntries([own]), kept })).querySelector('a.index__link').textContent).toBe('github.com/cocodedk/tmux-zipper');
+  test('should invite to play a game instead of showing its address', () => {
+    const games = { groups: [{ id: 'spil', title: 'Spil i browseren', ink: 'saffron' }], entries: [{ ...entries[0], group: 'spil' }] };
+    expect(page(renderCatalogue({ catalogue: games, sites, kept })).querySelector('a.index__link').textContent).toBe('Prøv spillet');
   });
 
   test('should leave an entry without a site unlinked', () => {
