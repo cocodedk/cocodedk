@@ -15,4 +15,9 @@ export const DATA = {
 export const LINK_WORDS = { spil: 'Prøv spillet', tv: 'Prøv spillet', kunder: 'Se hjemmesiden' };
 export const LINK_WORDS_DEFAULT = 'Se projektet';
 
+// The button that opens the rest of the catalogue under the picks on the front page.
+export const MORE_WORDS = (count) => `Se resten af kataloget (${count} ${count === 1 ? 'værk' : 'værker'})`;
+// The id suffix of a group's second section, the one inside the opened rest.
+export const MORE_ID = 'mere';
+
 export const picturePath = (entry) => `${DATA.dir}/${entry.id}.${entry.picture === 'house' ? 'svg' : 'webp'}`;

@@ -54,6 +54,8 @@
   .index__group{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding-top:22px;margin-top:44px}
   .index__group h3{grid-column:1/4;margin:14px 0 0;position:sticky;top:calc(var(--head) + 24px);align-self:start}
   .index__list{grid-column:4/13}
+  /* the button starts where the cards do, in the fourth of twelve columns */
+  .index__open{margin-left:calc((100% + var(--gap)) / 4)}
   .services-wrap h2{grid-column:1/6}
   .services-wrap .services{grid-column:6/13}
   .services-wrap .section__head{display:contents}
