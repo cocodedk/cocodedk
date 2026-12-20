@@ -36,8 +36,8 @@ function catalogue(works, copy) {
     .forEach((w) => {
       const words = english(copy.works, 'work', w.name);
       const name = english(copy.groups, 'group', w.kind);
-      if (groups.at(-1)?.name !== name) groups.push({ name, items: [] });
-      groups.at(-1).items.push({ name: words.name || w.name, line: words.line, url: w.url });
+      if (!groups.some((g) => g.name === name)) groups.push({ name, items: [] });
+      groups.find((g) => g.name === name).items.push({ name: words.name || w.name, line: words.line, url: w.url });
     });
   return groups;
 }

@@ -59,6 +59,8 @@ cocodedk/
 - `README.md` is generated: change the partials or `readme/copy.en.json`, never the README. A work on the page
   without English copy stops the build on purpose
 - `templates/partials/catalogue.html` is generated: change `data/catalogue.json` and run `npm run sites:render`, never the partial
+- An entry with `"front": true` shows on the front of the catalogue; the rest open in place behind one button
+  ("Se resten af kataloget"). The menu sheet links only the front groups
 - An entry with `"picture": "house"` gets a plate drawn by the build (`images/works/<id>.svg`); its optional `"motif"` names the drawing
   from `scripts/sites/motifs/` (no motif gives `shapes`, an unknown one stops the run)
 - No third-party requests from the page: fonts, scripts and styles are all served from cocode.dk

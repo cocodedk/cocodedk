@@ -79,6 +79,12 @@ describe('rendering the catalogue', () => {
     expect(cardOf(render(), 'Tetris').querySelector('a.index__link').textContent).toBe('Se projektet');
   });
 
+  test('should put the works not picked for the front behind one button', () => {
+    const picked = [{ ...entries[0], front: true }, entries[1]];
+    const more = page(renderCatalogue({ ...withEntries(picked), kept })).querySelector('details.index__more');
+    expect(more.querySelector('summary').textContent).toBe('Se resten af kataloget (1 værk)');
+  });
+
   test('should mark a house-drawn picture, which keeps its own colours', () => {
     const house = { ...entries[0], picture: 'house' };
     expect(page(renderCatalogue({ ...withEntries([house]), kept })).querySelector('.index__pic').classList.contains('index__pic--house')).toBe(true);

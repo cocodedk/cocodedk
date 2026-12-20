@@ -25,8 +25,8 @@ describe('the catalogue data', () => {
     expect(renderCatalogue({ catalogue, sites, kept: keptBlocks(current) })).toBe(current);
   });
 
-  test('should link every catalogue group from the menu sheet, and nothing else', () => {
-    const groups = [...page(DATA.partial).querySelectorAll('.index__group h3')].map((h) => `#${h.id}`);
+  test('should link every catalogue group on the front from the menu sheet, and nothing else', () => {
+    const groups = [...page(DATA.partial).querySelectorAll('.index > .index__group h3')].map((h) => `#${h.id}`);
     const links = [...page('templates/partials/dock.html').querySelectorAll('.toc__groups a')].map((a) => a.getAttribute('href'));
     expect(new Set(links)).toEqual(new Set(groups));
   });
