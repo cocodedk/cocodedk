@@ -612,6 +612,19 @@
       }
     }
   },
+  "lpterapi": {
+    "image": "https://lpterapi.dk/assets/images/brand/social-card.png",
+    "repo": null,
+    "status": 200,
+    "url": "https://lpterapi.dk",
+    "versions": {
+      "da": {
+        "description": "Terapi der kan mærkes. Individuel terapi, parterapi, traumeterapi og familieterapi hos terapeut Lotte i Roskilde, Slagelse eller online. Book en gratis 20-minutters samtale.",
+        "title": "Terapi der kan mærkes. | LP Terapi",
+        "url": "https://lpterapi.dk"
+      }
+    }
+  },
   "markdown": {
     "image": "https://markdown.cocode.dk/og.png",
     "repo": "markdown",
