@@ -32,6 +32,7 @@ figcaption.sc{margin-top:12px}
 .scene--swan{--page:#1F4D43;--ink:#F6EFE0;--ink-2:#CFE0D3;--lapis:#EDB651;--accent:#E8A63A}
 .scene--parvaz{--page:#E8A63A;--ink:#1E2A5E;--ink-2:#1E2A5E;--lapis:#1E2A5E;--accent:#1E2A5E}
 .scene--mail{--page:#1D2130;--ink:#F6EFE0;--ink-2:#DFCFAE;--lapis:#EDB651;--accent:#C07F14}
+.scene--comic{--page:#13202F;--ink:#F6EFE0;--ink-2:#C9D3DC;--lapis:#F0A45C;--accent:#E8833A}
 .scene--therapy{--page:#EBB9A3;--ink:#1D2130;--ink-2:#4A3A33;--lapis:#1D2130;--accent:#9B4A38}
 .scene__inner{display:grid;grid-template-columns:minmax(0,1fr);row-gap:22px;padding-block:48px 52px}
 .scene__art{margin:0;min-width:0;min-height:0}

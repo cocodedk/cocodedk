@@ -16,6 +16,7 @@
 <a href="https://parvaz.cocode.dk"><img src="readme/img/work-parvaz.svg" width="400" alt="No. 4, Parvaz. Android app. Parvaz means flight in Persian. The app gives people in Iran a way around the censorship."></a>
 <a href="mailto:bb@cocode.dk?subject=claude-email"><img src="readme/img/work-claude-email.svg" width="400" alt="No. 5, claude-email. AI tool. I send an email with a task. An AI agent does the work and replies when it's done."></a>
 <a href="https://lpterapi.dk"><img src="readme/img/work-lpterapi-dk.svg" width="400" alt="No. 6, lpterapi.dk. Client project. A website for a couples therapist. Calm and simple, so the first step is easier to take."></a>
+<a href="mailto:bb@cocode.dk?subject=Unjudgeable"><img src="readme/img/work-unjudgeable.svg" width="400" alt="No. 7, Unjudgeable. My own project. A short thriller I wrote, turned into a 148-page comic with AI agents as my workshop."></a>
 </p>
 
 <br>

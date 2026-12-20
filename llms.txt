@@ -34,6 +34,7 @@ AI agents running in the visitor's browser can use the page's WebMCP tools (`doc
 - [Parvaz](https://parvaz.cocode.dk): Persian-first Android app that gives people in Iran a way around internet censorship in Chrome and other Chromium browsers. The app connects through a Google Apps Script relay, using an access link supplied by whoever runs the relay, usually a technical helper. Whoever runs the relay can read what passes through it. Parvaz means flight in Persian.
 - [claude-email](https://claude-email.cocode.dk): Send a task by e-mail; a Claude Code agent does the work and replies when it is done. Handles several agents at once. Demo on request.
 - [lpterapi.dk](https://lpterapi.dk): Client project. A calm, simple website for LP Terapi, couples therapy in Roskilde, Slagelse and online.
+- Unjudgeable: His own project, not public yet. A short thriller he wrote, turned into a 148-page comic with AI agents as the workshop: a written adaptation method, a page-by-page script, characters built and lit in Blender, and vector pages. Ask him about it.
 
 ## Android apps
 

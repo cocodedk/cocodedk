@@ -14,7 +14,7 @@
     "App til Android": "Android app",
     "Mit eget produkt": "My own product",
     "AI-værktøj": "AI tool",
-    "Kundeprojekt": "Client project"
+    "Kundeprojekt": "Client project", "Mit eget projekt": "My own project"
   },
   "groups": {
     "Apps til Android": "Android apps",
@@ -99,6 +99,7 @@
     "Barrage": { "line": "Artillery across 15 battlefields, where every crater stays." },
     "Invaders": { "line": "Shoot down aliens across 18 worlds, and get a movie trailer of your run." },
     "Pārsa": { "line": "Walk through Persepolis in the spring of 330 BCE, just before the city burned." },
+    "Unjudgeable": { "line": "A short thriller I wrote, turned into a 148-page comic with AI agents as my workshop." },
     "Persia": { "line": "A shooter with angry animals, where you hear each animal's name in Persian." },
     "Glasswing": { "line": "Dragonflies in the reeds. Zoom in close on one of them." },
     "Babak Transliterate": { "line": "Type Persian in ordinary letters, and AI turns it into Persian script. For Chrome." },

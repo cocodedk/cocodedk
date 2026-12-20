@@ -17,7 +17,7 @@ describe('the English model of the page', () => {
   });
 
   test('should hold the featured works in page order', () => {
-    expect(model.works.map((w) => w.name)).toEqual(['SwanReady', 'Weather', 'Metrologist', 'Parvaz', 'claude-email', 'lpterapi.dk']);
+    expect(model.works.map((w) => w.name)).toEqual(['SwanReady', 'Weather', 'Metrologist', 'Parvaz', 'claude-email', 'lpterapi.dk', 'Unjudgeable']);
   });
 
   test('should hold every catalogue entry exactly once', () => {
