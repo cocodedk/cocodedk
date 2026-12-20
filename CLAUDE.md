@@ -6,7 +6,7 @@ GitHub profile repository and the cocode.dk homepage for Babak Bandpey, AI consu
 
 - **Language / Runtime**: JavaScript (ES modules) / Node.js 22.15 or newer (webpack-dev-server 6 needs it; CI uses 26)
 - **Framework**: none. Static HTML and CSS, three small scripts, Webpack 5
-- **Language of the page**: Danish. English is phase two; until it exists there is no language switch
+- **Language of the page**: Danish, and the same page in English at `/en.html` (a quiet DA / EN switch in the header and the menu sheet)
 - **Package / Namespace**: `cocodedk`
 
 ---
@@ -63,6 +63,9 @@ cocodedk/
   ("Se resten af kataloget"). The menu sheet links only the front groups
 - An entry with `"picture": "house"` gets a plate drawn by the build (`images/works/<id>.svg`); its optional `"motif"` names the drawing
   from `scripts/sites/motifs/` (no motif gives `shapes`, an unknown one stops the run)
+- The English page is the Danish partials with their words swapped at build time: `scripts/english/words.json` pairs each
+  Danish phrase with its English one, and the catalogue takes its words from `readme/copy.en.json`. Change a Danish
+  phrase, change its pair; `tests/english.test.js` fails on a pair no partial uses and on Danish left on the English page
 - No third-party requests from the page: fonts, scripts and styles are all served from cocode.dk
 - WebMCP (`js/webmcp.js`) offers six tools to an AI agent in the visitor's browser: `list_works`, `get_services`,
   `get_about`, `get_contact`, `go_to_section`, `draft_inquiry`. They answer from the page itself through `js/page-facts.js`, so the

@@ -120,3 +120,9 @@ figcaption.sc{margin-top:12px}
 .colophon{border-top:1px solid rgba(246,239,224,.35);padding-block:26px 40px;display:grid;gap:10px;font-size:1rem;color:var(--on-lapis-2)}
 .colophon .wordmark{color:var(--on-lapis)}
 .colophon .wordmark i{color:var(--saffron)}
+/* the language switch: quiet small capitals, the current language unlinked */
+.lang{margin:0;font-family:var(--sc);font-size:1rem;letter-spacing:.06em;color:inherit;opacity:.8}
+.lang a{color:inherit}
+.lang [aria-current]{font-weight:600}
+.nav .lang{margin-left:18px}
+.sheet .bar .lang{margin-left:auto;margin-right:20px}
