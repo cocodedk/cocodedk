@@ -48,7 +48,7 @@
 
 <p align="center"><b>Games in the browser</b><br>
 <a href="https://7kasif.cocode.dk/"><b>7kasif</b></a> · A card game for several players, with its own tournament app.<br>
-<a href="https://dune.cocode.dk/"><b>Dune</b></a> · A strategy game in the browser.<br>
+<a href="https://dune.cocode.dk/"><b>Saltglass</b></a> · A strategy game on the floor of a dried-up sea.<br>
 <a href="https://tiefighter.cocode.dk/"><b>TIE Fighter</b></a> · A 3D game in the browser.<br>
 <a href="https://tetris.cocode.dk/"><b>Tetris</b></a> · The classic block game in the browser.<br>
 <a href="https://wonderland.cocode.dk/"><b>Zombie Panic in Wonderland</b></a> · A 3D game where you hold the road against the zombies.<br>
@@ -56,6 +56,7 @@
 <a href="https://barrage.cocode.dk/"><b>Barrage</b></a> · Artillery across 15 battlefields, where every crater stays.<br>
 <a href="https://invaders.cocode.dk/"><b>Invaders</b></a> · Shoot down aliens across 18 worlds, and get a movie trailer of your run.<br>
 <a href="https://persia.cocode.dk/"><b>Persia</b></a> · A shooter with angry animals, where you hear each animal's name in Persian.<br>
+<a href="https://persepolis.cocode.dk/"><b>Pārsa</b></a> · Walk through Persepolis in the spring of 330 BCE, just before the city burned.<br>
 <a href="https://glasswing.cocode.dk/"><b>Glasswing</b></a> · Dragonflies in the reeds. Zoom in close on one of them.</p>
 
 <p align="center"><b>Learn a language</b><br>
@@ -67,6 +68,7 @@
 
 <p align="center"><b>AI tools</b><br>
 <a href="https://jev-bench.cocode.dk/"><b>Jev Bench</b></a> · Measures how fast and how accurately AI models sort, and compares them.<br>
+<a href="https://svg.cocode.dk/"><b>SVG Benchmark</b></a> · Five open AI models draw hands and faces. See the drawings and how long each model took.<br>
 <a href="https://graph-loop.cocode.dk"><b>graph-loop</b></a> · AI agents that work on programming tasks without continuous supervision.<br>
 <a href="https://rag.cocode.dk/"><b>zjm-rag</b></a> · Finds the file with the answer and answers from it.<br>
 <b>MCP servers</b> · Give an AI access to calendars, tasks and memory.<br>
@@ -75,6 +77,7 @@
 <a href="https://tanks.cocode.dk/"><b>Tank Benchmark</b></a> · Seven setups build the same tank game. See the cost, the time and the result.<br>
 <a href="https://oc-vs-pi.cocode.dk/"><b>opencode vs pi</b></a> · Two AI coding agents get the same task. Which is faster, and which does it better?<br>
 <a href="https://loops.cocode.dk/"><b>Loop Engineering</b></a> · Fact-checked notes on letting an AI work in loops until the job is done.<br>
+<a href="https://ai.cocode.dk/"><b>Chain-of-thought vs latent reasoning</b></a> · Watch two identical neural networks solve the same maze: one thinks in words, the other in numbers.<br>
 <a href="https://message-test.cocode.dk/"><b>Message Test</b></a> · Checks whether a document actually gets its message across.<br>
 <a href="https://natural-parallel.cocode.dk/"><b>Natural Parallel</b></a> · Holds a plan up against how nature solved the same problem.<br>
 <a href="https://agent-linters.cocode.dk/"><b>Agent Linters</b></a> · Turns error messages in code into short orders an AI can act on.<br>
