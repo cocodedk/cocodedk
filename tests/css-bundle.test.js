@@ -42,7 +42,7 @@ describe('css bundle', () => {
   });
 
   test('should keep every plate rule from the real stylesheets', () => {
-    expect(bundleCss(path.join(__dirname, '..', 'css')).css).toContain('.scene--guard{');
+    expect(bundleCss(path.join(__dirname, '..', 'css')).css).toContain('.scene--swan{');
   });
 
   test('should bundle the real stylesheets in cascade order', () => {

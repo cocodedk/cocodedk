@@ -439,6 +439,24 @@
       }
     }
   },
+  "guard": {
+    "image": "https://guard.cocode.dk/og.png",
+    "repo": null,
+    "status": 200,
+    "url": "https://guard.cocode.dk",
+    "versions": {
+      "da": {
+        "description": "Blokerer farlige sider og reklamer for alle dine enheder og skriver til dig, når der sker noget, du bør vide.",
+        "title": "Cocode Guard: en lille boks, der holder vagt over dit hjemmenetværk",
+        "url": "https://guard.cocode.dk"
+      },
+      "en": {
+        "description": "Blocks dangerous sites and ads for every device and messages you when something happens that you should know about.",
+        "title": "Cocode Guard: a small box that keeps watch over your home network",
+        "url": "https://guard.cocode.dk/en/"
+      }
+    }
+  },
   "hej": {
     "image": "https://hej.cocode.dk/og.png",
     "repo": "English-Danish-Lessons",

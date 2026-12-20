@@ -67,6 +67,7 @@
     { "id": "job-jagger", "group": "ai", "name": "job-jagger", "line": "Søg job med AI: et CV og en ansøgning til hvert opslag, og en bedre LinkedIn-profil." },
     { "id": "linkedin-editor", "group": "ai", "name": "LinkedIn Profile Editor", "line": "Lader en AI rette din LinkedIn-profil for dig." },
     { "id": "outlook-webmcp", "group": "ai", "name": "Outlook WebMCP", "line": "Giver din AI-agent værktøjer til Outlook i browseren. Den sender aldrig mails." },
+    { "id": "guard", "group": "tools", "name": "Cocode Guard", "line": "En lille boks ved routeren, der holder farlige sider og reklamer ude af hjemmet. 2.995 kr. med installation.", "url": "https://guard.cocode.dk" },
     { "id": "png2svg", "group": "tools", "name": "png2svg", "line": "Gør billeder til skarp vektorgrafik." },
     { "id": "usb", "group": "tools", "name": "USB Formatter", "line": "Sletter og formaterer en USB-nøgle, med sikring mod uheld." },
     { "id": "overlay-killer", "group": "tools", "name": "Overlay Killer", "line": "Fjerner pop-ups, der spærrer for siden. Til Chrome og Firefox.", "url": "https://github.com/cocodedk/overlay-killer", "picture": "house", "motif": "popup" },

@@ -82,7 +82,7 @@ describe('WebMCP', () => {
   test('should introduce Babak in the page\'s own words', async () => {
     const reg = registry(); put(document, reg);
     const tool = await start(reg);
-    expect((await tool('get_services').execute({})).who).toBe('Babak Bandpey, AI-konsulent. Jeg hjælper virksomheder med at bruge AI. Og jeg kan bygge det, du har brug for.');
+    expect((await tool('get_services').execute({})).who).toBe('Babak Bandpey, AI-konsulent. Jeg hjælper virksomheder med at bruge AI. Og jeg bygger selv det, jeg anbefaler.');
   });
 
   test('should answer get_about from the page', async () => {
@@ -106,7 +106,7 @@ describe('WebMCP', () => {
   test('should narrow list_works to the featured ones on request', async () => {
     const reg = registry(); put(document, reg);
     const tool = await start(reg);
-    expect((await tool('list_works').execute({ featured_only: true })).works).toHaveLength(7);
+    expect((await tool('list_works').execute({ featured_only: true })).works).toHaveLength(document.querySelectorAll('.scene').length);
   });
 
   test('should scroll to a place that exists', async () => {

@@ -1,8 +1,8 @@
 {
   "intro": {
     "kicker": "Babak Bandpey, AI consultant",
-    "title": ["I help businesses put AI to work.", "And I can help build what you need."],
-    "lead": "This is what I've made: apps, games, websites and AI tools. Have a look around, and tell me if you want something like it. It has grown to more than 100 software projects on GitHub, public and private."
+    "title": ["I help businesses put AI to work.", "And I build what I recommend myself."],
+    "lead": "This is what I've made: apps, games, websites and AI tools. Have a look around, and tell me if you want something like it."
   },
   "headings": {
     "works": { "title": "Selected works", "note": "The things I'm most glad I made." },
@@ -14,7 +14,7 @@
     "App til Android": "Android app",
     "Mit eget produkt": "My own product",
     "AI-værktøj": "AI tool",
-    "Kundeprojekt": "Client project"
+    "Kundeprojekt": "Client project", "Mit eget projekt": "My own project"
   },
   "groups": {
     "Apps til Android": "Android apps",
@@ -27,7 +27,7 @@
     "Kundeprojekter": "Client projects"
   },
   "works": {
-    "Cocode Guard": { "line": "A small box by the router. Blocks bad sites and ads, and warns you about new devices and fake routers. 2,995 DKK installed." },
+    "Cocode Guard": { "line": "A small box by the router that keeps bad sites and ads out of the home. 2,995 DKK installed." },
     "Weather": { "line": "The weather anywhere. Look up a city or let the phone find you, and see if the bike stays home today." },
     "Metrologist": { "line": "Estimate the size of a wall, door or window from one photo. Put a printed reference stick of known size against it and mark the corners." },
     "SwanReady": { "line": "My own AI agent for manufacturers who want the Nordic Swan Ecolabel. It goes through the requirements with you, one at a time." },
@@ -99,6 +99,7 @@
     "Barrage": { "line": "Artillery across 15 battlefields, where every crater stays." },
     "Invaders": { "line": "Shoot down aliens across 18 worlds, and get a movie trailer of your run." },
     "Pārsa": { "line": "Walk through Persepolis in the spring of 330 BCE, just before the city burned." },
+    "Unjudgeable": { "line": "A short thriller I wrote, turned into a 148-page comic with AI agents as my workshop." },
     "Persia": { "line": "A shooter with angry animals, where you hear each animal's name in Persian." },
     "Glasswing": { "line": "Dragonflies in the reeds. Zoom in close on one of them." },
     "Babak Transliterate": { "line": "Type Persian in ordinary letters, and AI turns it into Persian script. For Chrome." },
