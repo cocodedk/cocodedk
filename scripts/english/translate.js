@@ -8,8 +8,9 @@ const path = require('path');
 const WORDS = JSON.parse(fs.readFileSync(path.join(__dirname, 'words.json'), 'utf8'));
 const LONGEST_FIRST = Object.entries(WORDS).sort(([a], [b]) => b.length - a.length);
 
-// Partials the English page leaves out: the structured data speaks for the business once, in Danish.
-const DANISH_ONLY = ['structured'];
+// Partials the English page leaves out: the structured data speaks for the business once, in Danish,
+// and the sikkerhedstjek offer is for Danish clients only.
+const DANISH_ONLY = ['structured', 'campaign'];
 
 const ENTITIES = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#39;': "'" };
 const unesc = (s) => s.replace(/&(amp|lt|gt|quot|#39);/g, (e) => ENTITIES[e]);
@@ -41,4 +42,4 @@ function englishPartials(partials, copy) {
   return { ...translated, catalogue: translateCatalogue(partials.catalogue, copy) };
 }
 
-module.exports = { WORDS, translate, englishPartials };
+module.exports = { WORDS, DANISH_ONLY, translate, englishPartials };

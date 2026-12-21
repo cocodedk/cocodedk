@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import copy from '../readme/copy.en.json';
-import { WORDS, translate, englishPartials } from '../scripts/english/translate';
+import { WORDS, DANISH_ONLY, translate, englishPartials } from '../scripts/english/translate';
 
 const dir = path.join(__dirname, '../templates/partials');
 const partials = Object.fromEntries(fs.readdirSync(dir).filter((f) => f.endsWith('.html'))
@@ -23,11 +23,12 @@ describe('the English page', () => {
   });
 
   test('should keep every id of the Danish page, so links and the WebMCP tools work in both', () => {
-    expect(ids(Object.values(english).join(''))).toEqual(ids(Object.values(partials).join('')));
+    const shared = Object.entries(partials).filter(([name]) => !DANISH_ONLY.includes(name)).map(([, html]) => html);
+    expect(ids(Object.values(english).join(''))).toEqual(ids(shared.join('')));
   });
 
-  test('should leave out the structured data, which speaks once, in Danish', () => {
-    expect(english.structured).toBe('');
+  test('should leave out the structured data and the Danish-only offer', () => {
+    expect(DANISH_ONLY.map((name) => english[name])).toEqual(['', '']);
   });
 
   test('should stop on a catalogue work the English copy does not know', () => {
