@@ -48,7 +48,7 @@ offer while it runs and drop it by itself when it has closed.
 
 - `templates/partials/campaign.html`: `<section class="section section--ruled campaign" id="sikkerhedstjek" hidden>`,
   placed in `templates/template.html` between the hero and the works.
-- The closing date lives once, in the section: `<time datetime="2026-11-30">30. november</time>`. A test
+- The closing date lives once, in the section: `<time datetime="2027-01-15">15. januar</time>`. A test
   holds the readable text to the machine date.
 - `js/campaign.js`, `initCampaign({ now })`: shows the section while the visitor's own date is on or
   before that date; otherwise leaves it hidden. The visitors are in Denmark, so their clock is the
@@ -65,7 +65,7 @@ offer while it runs and drop it by itself when it has closed.
 - Heading: Jeg tjekker låsene på én hjemmeside. Skal det være din?
 - Lead: Jeg prøver en ny måde at arbejde på. Derfor tager jeg kun én hjemmeside, til fast pris.
 - Price: 1.995 kr. ekskl. moms
-- Deadline: Skriv senest 30. november
+- Deadline: Skriv senest 15. januar
 - Steps, heading "Sådan foregår det":
   1. Skriv til mig med adressen på din hjemmeside.
   2. Jeg vælger én hjemmeside og giver alle besked.
@@ -88,7 +88,7 @@ Launch:
 > hjemmeside, ikke flere, til en fast pris: 1.995 kr. ekskl. moms.
 >
 > Sådan foregår det:
-> 1. Du skriver til mig med adressen på din hjemmeside, senest 30. november.
+> 1. Du skriver til mig med adressen på din hjemmeside, senest 15. januar.
 > 2. Jeg vælger én hjemmeside og giver alle besked.
 > 3. Du giver skriftlig tilladelse. Før det rører jeg ingenting.
 > 4. Jeg tester forsigtigt, så siden kan køre videre imens.
@@ -103,7 +103,7 @@ Launch:
 Reminder, three days before the closing date:
 
 > Tre dage tilbage. Jeg tager stadig kun én hjemmeside til et let sikkerhedstjek for 1.995 kr. ekskl.
-> moms. Skriv senest 30. november med adressen på din hjemmeside: bb@cocode.dk. Hvordan det
+> moms. Skriv senest 15. januar med adressen på din hjemmeside: bb@cocode.dk. Hvordan det
 > foregår, står på cocode.dk.
 
 ## Decided by Babak
@@ -115,7 +115,7 @@ Reminder, three days before the closing date:
 
 ## Calls made by Claude (Babak can overrule any of these)
 
-- Price 1.995 kr. ekskl. moms. Closing date 30 November 2026 is provisional: launch day plus ten days.
+- Price 1.995 kr. ekskl. moms. Closing date 15 January 2027 (Babak, 2026-12-21; it was a provisional 30 November 2026).
 - The public line "Jeg prøver en ny måde at arbejde på".
 - The section sits right under the hero, with no menu entry.
 - Merging the branch is the launch (the site deploys on push to main), so the date is set just before.

@@ -34,7 +34,7 @@
 
 **Interfaces:**
 - `initCampaign({ now = new Date() } = {}): void` finds `#sikkerhedstjek`, reads its `time[datetime]` and sets `section.hidden = false` when that is a `YYYY-MM-DD` day and `now.toLocaleDateString('sv-SE')` (the visitor's date, same shape) is on or before it; otherwise `true`.
-- Markup: `<section class="section section--ruled campaign" id="sikkerhedstjek" aria-labelledby="h-sikkerhedstjek" hidden>`, `<time datetime="2026-11-30">30. november</time>`, `<a class="btn campaign__mail">`; the rest of the markup is the builder's.
+- Markup: `<section class="section section--ruled campaign" id="sikkerhedstjek" aria-labelledby="h-sikkerhedstjek" hidden>`, `<time datetime="2027-01-15">15. januar</time>`, `<a class="btn campaign__mail">`; the rest of the markup is the builder's.
 
 - [ ] **Step 1: Write the failing tests** in `tests/campaign.test.js`
 
@@ -46,11 +46,11 @@ const at = (iso) => ({ now: new Date(iso) });
 
 describe('the sikkerhedstjek campaign', () => {
   let section;
-  beforeEach(() => { loadPage(); section = document.getElementById('sikkerhedstjek'); section.querySelector('time').dateTime = '2026-11-30'; });
+  beforeEach(() => { loadPage(); section = document.getElementById('sikkerhedstjek'); section.querySelector('time').dateTime = '2027-01-15'; });
 
   test('should be hidden until the script shows it', () => { expect(section.hidden).toBe(true); });
-  test('should show on the closing date', () => { initCampaign(at('2026-11-30T12:00:00Z')); expect(section.hidden).toBe(false); });
-  test('should hide the day after the closing date', () => { initCampaign(at('2026-12-01T12:00:00Z')); expect(section.hidden).toBe(true); });
+  test('should show on the closing date', () => { initCampaign(at('2027-01-15T12:00:00Z')); expect(section.hidden).toBe(false); });
+  test('should hide the day after the closing date', () => { initCampaign(at('2027-01-16T12:00:00Z')); expect(section.hidden).toBe(true); });
   test('should stay hidden when the date is not a date', () => {
     section.querySelector('time').setAttribute('datetime', 'snart'); initCampaign(at('2026-11-20T12:00:00Z'));
     expect(section.hidden).toBe(true);
