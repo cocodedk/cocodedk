@@ -2,7 +2,7 @@
 // --cover how far the next one has come up over it. css/slide.css does the rest.
 
 // Must say the same as the media query around "THE SLIDE" in css/slide.css.
-const STACK = '(prefers-reduced-motion: no-preference) and (min-height: 600px) and (max-height: 1400px)';
+const STACK = '(prefers-reduced-motion: no-preference) and (min-height: 600px) and (max-height: 1400px) and (min-width: 720px)';
 const clamp = (v) => Math.min(1, Math.max(0, v));
 
 export function initScenes() {

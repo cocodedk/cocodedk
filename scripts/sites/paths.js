@@ -11,4 +11,10 @@ export const DATA = {
   dir: 'images/works',
 };
 
+// What a card's link says, by the group it sits in: what the visitor gets by following it.
+export const LINK_WORDS = { spil: 'Prøv spillet', tv: 'Prøv spillet', kunder: 'Se hjemmesiden' };
+export const LINK_WORDS_DEFAULT = 'Se projektet';
+// Code on GitHub is a project to look at, whatever its group: there is nothing to play or visit yet.
+export const CODE_HOST = 'https://github.com';
+
 export const picturePath = (entry) => `${DATA.dir}/${entry.id}.${entry.picture === 'house' ? 'svg' : 'webp'}`;

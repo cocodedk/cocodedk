@@ -5,7 +5,7 @@ import fs from 'fs';
 import path from 'path';
 import { JSDOM } from 'jsdom';
 import { buildModel } from './model.js';
-import { plates } from './svg.js';
+import { plates, showsPicture, withPictures } from './svg.js';
 import { FACES, fontCss } from './fonts.js';
 import { hero } from './hero.js';
 import { workCard, contactCard, heading } from './cards.js';
@@ -20,6 +20,7 @@ const page = fs.readdirSync(partials).sort().map((f) => read(path.join(partials,
 const doc = new JSDOM(page).window.document;
 const model = buildModel(doc, JSON.parse(read(path.join(root, 'readme/copy.en.json'))));
 const art = plates(read(path.join(partials, 'sprite.html')));
+const artFor = (work) => (showsPicture(art, work.plate) ? withPictures(art, (file) => fs.readFileSync(path.join(root, file))) : art);
 
 // Each picture carries only the letters it shows. Drawing once without fonts tells us which.
 const DECODE = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"' };
@@ -37,7 +38,7 @@ const { serif, serifItalic, sans, sc } = FACES;
 
 await picture('hero.svg', [serif, sc], (css) => hero(model, css, art));
 for (const work of model.works) {
-  await picture(cardFile(work), [serif, serifItalic, sans, sc], (css) => workCard(work, css, art));
+  await picture(cardFile(work), [serif, serifItalic, sans, sc], (css) => workCard(work, css, artFor(work)));
 }
 for (const key of Object.keys(model.headings)) {
   await picture(`heading-${key}.svg`, [serif], (css) => heading(model.headings[key].title, css));

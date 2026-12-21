@@ -6,8 +6,8 @@ const work = (name) => readWorks().find((w) => w.name === name);
 describe('what the page says about itself', () => {
   beforeEach(loadPage);
 
-  test('should list the seven featured works first', () => {
-    expect(readWorks().map((w) => w.featured).join('').startsWith('true'.repeat(7) + 'false')).toBe(true);
+  test('should list the featured works first', () => {
+    expect(readWorks().map((w) => w.featured).join('').startsWith('true'.repeat(document.querySelectorAll('.scene').length) + 'false')).toBe(true);
   });
 
   test('should say what Cocode Guard costs', () => {
@@ -30,12 +30,12 @@ describe('what the page says about itself', () => {
     expect(work('Guard for Android').description).toContain('Første version kan hentes på GitHub');
   });
 
-  test('should put Cocode Guard on top of the stack', () => {
-    expect(readWorks()[0].name).toBe('Cocode Guard');
+  test('should put SwanReady on top of the stack', () => {
+    expect(readWorks()[0].name).toBe('SwanReady');
   });
 
   test('should list the whole catalogue after them', () => {
-    expect(readWorks().slice(7).filter((w) => !w.featured).length).toBe(document.querySelectorAll('.index__list > li').length);
+    expect(readWorks().slice(document.querySelectorAll('.scene').length).filter((w) => !w.featured).length).toBe(document.querySelectorAll('.index__list > li').length);
   });
 
   test('should give a featured work its kind', () => {
@@ -59,7 +59,7 @@ describe('what the page says about itself', () => {
   });
 
   test('should say so when a work has no site of its own', () => {
-    expect(work('Unity Foundation').url).toBeNull();
+    expect(work('MCP-servere').url).toBeNull();
   });
 
   test('should not offer an on-page jump as a work\'s site', () => {
@@ -67,7 +67,7 @@ describe('what the page says about itself', () => {
   });
 
   test('should introduce Babak the way the page does', () => {
-    expect(readIntro()).toBe('Babak Bandpey, AI-konsulent. Jeg hjælper virksomheder med at bruge AI. Og jeg kan bygge det, du har brug for.');
+    expect(readIntro()).toBe('Babak Bandpey, AI-konsulent. Jeg hjælper virksomheder med at bruge AI. Og jeg bygger selv det, jeg anbefaler.');
   });
 
   test('should read the letter in Om mig, paragraph by paragraph', () => {

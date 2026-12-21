@@ -44,6 +44,13 @@ export const lines = (list, x, y, lh) =>
 // The sprite's patterns and plates, without the invisible <svg> that holds them on the page.
 export const plates = (sprite) => sprite.slice(sprite.indexOf('>') + 1, sprite.lastIndexOf('</svg>')).trim();
 
+// GitHub shows an SVG as an image, and an image may not load other files: a plate that shows a picture
+// (href="/images/...webp") carries it inside as data. Only the cards whose plate needs it get it.
+const PICTURE_HREF = /href="\/(images\/[^"]+\.webp)"/g;
+export const showsPicture = (markup, id) => (markup.match(new RegExp(`<symbol id="${id}"[\\s\\S]*?</symbol>`))?.[0] ?? '').includes('<image');
+export const withPictures = (markup, readFile) =>
+  markup.replace(PICTURE_HREF, (_, file) => `href="data:image/webp;base64,${readFile(file).toString('base64')}"`);
+
 // The site's paper grain and the soft shadow its mounted plates cast.
 export const GRAIN =
   '<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>' +

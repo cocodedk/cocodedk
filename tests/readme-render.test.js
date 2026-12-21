@@ -3,6 +3,7 @@ import { buildModel } from '../scripts/readme/model';
 import { renderReadme } from '../scripts/readme/markdown';
 import { workCard, heading } from '../scripts/readme/cards';
 import { hero } from '../scripts/readme/hero';
+import { withPictures } from '../scripts/readme/svg';
 import { loadPage } from './helpers/page';
 
 const card = { no: 1, name: 'R&D', kind: 'AI tool', line: 'Short.', url: 'https://x.cocode.dk', plate: 'art-x' };
@@ -48,6 +49,10 @@ describe('the README', () => {
 });
 
 describe('the pictures', () => {
+  test('should carry a plate\'s picture inside the card, since GitHub loads no other file', () => {
+    expect(withPictures('<image href="/images/works/x.webp"/>', () => Buffer.from('ab'))).toBe('<image href="data:image/webp;base64,YWI="/>');
+  });
+
   test('should set a work card title escaped', () => {
     expect(workCard(card, '', '')).toContain('R&amp;D');
   });
@@ -66,7 +71,7 @@ describe('the pictures', () => {
 
   test('should put the title in the hero', () => {
     loadPage();
-    expect(hero(buildModel(document, copy), '', '')).toContain('And I can help build');
+    expect(hero(buildModel(document, copy), '', '')).toContain('And I build what I recommend');
   });
 });
 

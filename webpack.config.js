@@ -3,6 +3,7 @@ const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 const CopyWebpackPlugin = require('copy-webpack-plugin');
 const { bundleCss } = require('./scripts/css-bundle.js');
+const { englishPartials } = require('./scripts/english/translate.js');
 
 // The page is one document, kept in pieces so no file outgrows the 200-line limit.
 // templates/template.html places each piece with <%= partials.name %>.
@@ -12,6 +13,26 @@ const partials = Object.fromEntries(
     .filter((file) => file.endsWith('.html'))
     .map((file) => [path.basename(file, '.html'), fs.readFileSync(path.join(partialsDir, file), 'utf8')])
 );
+// The English page at /en.html: the same pieces with their words swapped (scripts/english/translate.js).
+const englishCopy = JSON.parse(fs.readFileSync(path.join(__dirname, 'readme/copy.en.json'), 'utf8'));
+
+// One page per language from the same template. Built per compilation, so the dev server picks up a css
+// change and the page links the new name; cache: false, or a rebuild reuses the old page and drops the
+// stylesheet emitted here. Both pages link the one stylesheet, emitted once.
+const page = (filename, lang, pagePartials) => new HtmlWebpackPlugin({
+  template: 'templates/template.html',
+  filename,
+  cache: false,
+  templateParameters: (compilation) => {
+    const { css, file, paths } = bundleCss(path.join(__dirname, 'css'));
+    if (!compilation.getAsset(file)) compilation.emitAsset(file, new compilation.compiler.webpack.sources.RawSource(css));
+    compilation.fileDependencies.addAll(paths);
+    return { partials: pagePartials, stylesheet: file, lang };
+  },
+  inject: 'body',
+  scriptLoading: 'defer',
+  minify: false,
+});
 
 module.exports = {
   // mode comes from the command line: npm run build passes production, npm run dev development
@@ -22,21 +43,8 @@ module.exports = {
     clean: true,
   },
   plugins: [
-    new HtmlWebpackPlugin({
-      template: 'templates/template.html',
-      // Built per compilation, so the dev server picks up a css change and the page links the new name.
-      // cache: false, or a rebuild reuses the old page and drops the stylesheet emitted here.
-      cache: false,
-      templateParameters: (compilation) => {
-        const { css, file, paths } = bundleCss(path.join(__dirname, 'css'));
-        compilation.emitAsset(file, new compilation.compiler.webpack.sources.RawSource(css));
-        compilation.fileDependencies.addAll(paths);
-        return { partials, stylesheet: file };
-      },
-      inject: 'body',
-      scriptLoading: 'defer',
-      minify: false,
-    }),
+    page('index.html', 'da', partials),
+    page('en.html', 'en', englishPartials(partials, englishCopy)),
     // OG_CARD=1 also emits dist/og-card.html, the source of the share picture. See templates/og-card.html.
     ...(process.env.OG_CARD ? [new HtmlWebpackPlugin({
       template: 'templates/og-card.html',
