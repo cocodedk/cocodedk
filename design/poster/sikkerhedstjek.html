@@ -1,0 +1,138 @@
+<!doctype html>
+<!--
+  LinkedIn poster 1080x1350: "Sikkerhedstjek af din hjemmeside" (cocode.dk). One self-contained file, pixel plate drawn by the script below.
+  The deadline date (class "deadline", the line under the price) matches the closing date in templates/partials/campaign.html; change both and reprint.
+  Print: google-chrome-stable --headless --no-sandbox --disable-gpu --hide-scrollbars --force-device-scale-factor=2 --window-size=1080,1350 --virtual-time-budget=4000 --screenshot=$PWD/design/poster/sikkerhedstjek.png "file://$PWD/design/poster/sikkerhedstjek.html"
+-->
+<html lang="da"><head><meta charset="utf-8"><title>Sikkerhedstjek af din hjemmeside</title>
+<style>
+@font-face{font-family:'Ibarra Real Nova';font-style:normal;font-weight:400 700;src:url(../../fonts/ibarra-real-nova.woff2) format('woff2')}
+@font-face{font-family:'Ibarra Real Nova';font-style:italic;font-weight:400 700;src:url(../../fonts/ibarra-real-nova-italic.woff2) format('woff2')}
+@font-face{font-family:'Ysabeau Office';font-style:normal;font-weight:300 700;src:url(../../fonts/ysabeau-office.woff2) format('woff2')}
+@font-face{font-family:'Ysabeau SC';font-style:normal;font-weight:400 700;src:url(../../fonts/ysabeau-sc.woff2) format('woff2')}
+:root{--paper:#ECE2CF;--sheet:#F6EFE0;--ink:#1D2130;--ink2:#4A4639;--rule:#C8BCA4;--lapis:#233E8B;--lapis-deep:#1B3071;--saffron:#D8982C}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:var(--paper);color:var(--ink);font-family:'Ysabeau Office',sans-serif;font-size:30px;line-height:1.3}
+.poster{position:absolute;inset:0;padding:30px 56px 30px;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:10px}
+.rule2{height:6px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:0}
+.mark{font-family:'Ibarra Real Nova',serif;font-weight:600;font-size:44px;letter-spacing:-.01em}
+.mark i{font-style:normal;color:var(--lapis)}
+.who{font-family:'Ysabeau SC',sans-serif;font-weight:600;font-size:28px;letter-spacing:.06em;color:var(--ink2)}
+h1{font-family:'Ibarra Real Nova',serif;font-weight:600;font-size:84px;line-height:1.04;letter-spacing:-.015em;margin:12px 0 0;text-wrap:balance}
+.body{display:flex;gap:32px;margin-top:16px;flex:1;min-height:0}
+.plate{flex:none;background:var(--sheet);padding:12px;display:flex;align-items:center}
+.plate svg{display:block}
+.col{flex:1;display:flex;flex-direction:column}
+.lede{text-wrap:balance;font-size:30px;font-weight:600;line-height:1.2}
+.price{margin-top:14px;border-top:1px solid var(--rule);padding-top:12px;display:flex;align-items:baseline;gap:14px}
+.price b{font-family:'Ibarra Real Nova',serif;font-weight:700;font-size:60px;line-height:1;color:var(--lapis);letter-spacing:-.01em}
+.dl{font-size:32px;line-height:1.2;margin-top:8px;color:var(--ink2)}
+.deadline{font-family:'Ysabeau Office',sans-serif;font-weight:700;font-size:32px;color:#233E8B}
+.price span{font-size:30px;color:var(--ink2)}
+h2{font-family:'Ysabeau SC',sans-serif;font-weight:700;font-size:30px;letter-spacing:.05em;color:var(--lapis);margin:14px 0 6px}
+ol{list-style:none;counter-reset:s}
+li{counter-increment:s;position:relative;padding-left:40px;margin-bottom:6px;font-size:30px;line-height:1.2;text-wrap:balance}
+li::before{content:counter(s);position:absolute;left:0;top:-3px;font-family:'Ibarra Real Nova',serif;font-weight:700;font-size:38px;color:var(--lapis)}
+.cond{font-size:30px;line-height:1.2;font-weight:600;color:var(--ink);margin-top:8px;text-wrap:balance}
+.note{font-family:'Ibarra Real Nova',serif;font-size:28px;line-height:1.22;color:var(--ink2);margin-top:auto;border-top:1px solid var(--rule);padding-top:12px}
+footer{background:var(--lapis);color:var(--sheet);display:flex;justify-content:space-between;align-items:center;padding:16px 32px;font-weight:600;font-size:36px;margin-top:16px}
+</style></head><body><div class="poster">
+<header><div class="mark">cocode<i>.</i>dk</div><div class="who">Babak Bandpey</div></header><div class="rule2"></div>
+<h1>Jeg tjekker låsene<br>på én hjemmeside.<br>Skal det være din?</h1>
+<div class="body">
+<div class="plate"><svg id="art" shape-rendering="crispEdges" role="img" aria-label="Et browservindue med en dør, hvis lås undersøges med et forstørrelsesglas"></svg></div>
+<div class="col">
+<p class="lede">Jeg prøver en ny måde at arbejde på. Derfor tager jeg kun én hjemmeside, til fast pris.</p>
+<div class="price"><b>1.995 kr.</b><span>ekskl. moms</span></div>
+<p class="dl">Skriv senest <span class="deadline">15. januar</span></p>
+<h2>Sådan foregår det</h2>
+<ol><li>Skriv til mig med adressen på din hjemmeside.</li><li>Jeg vælger én hjemmeside og giver alle besked.</li><li>Du giver skriftlig tilladelse. Før det rører jeg ingenting.</li><li>Jeg tester forsigtigt, så&nbsp;siden kan køre videre imens.</li><li>Du får en rapport på almindeligt dansk, og vi gennemgår den sammen.</li></ol>
+<p class="cond">Webhotellet, hvor din hjemmeside ligger, skal også tillade tjekket. Det undersøger jeg, før jeg vælger.</p>
+<p class="note">Et let tjek, ikke en fuld sikkerhedstest. Jeg&nbsp;kan ikke love, at jeg finder alt.</p>
+</div></div>
+<footer><span>bb@cocode.dk</span><span>53 73 75 14</span><span>cocode.dk</span></footer>
+</div>
+<script>
+const PX=7;
+const PALETTE={K:'#1D2130',P:'#ECE2CF',S:'#F6EFE0',R:'#C8BCA4',L:'#233E8B',D:'#1B3071',Y:'#D8982C',N:'#4A4639',M:'#6A80BC',O:'#A06F1A'};
+const ART=[
+'..........................................',
+'.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.',
+'.KLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLK.',
+'.KLSSLSSLSSLLLLLLLLLLLLLLLLLLLLLLLLLLLLLK.',
+'.KLSSLSSLSSLLLLLLLLLLLLLLLLLLLLLLLLLLLLLK.',
+'.KLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLK.',
+'.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.',
+'.KSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSK.',
+'.KSKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKSSK.',
+'.KSKPNNNPPPPPPPPPPPPPPPPPPPPPPPPPPPPPKSSK.',
+'.KSKPLLLPPRRRRRRRRRRRRRRRRRPPPPPPPPPPKSSK.',
+'.KSKPLLLPPPPPPPPPPPPPPPPPPPPPPPPPPPPPKSSK.',
+'.KSKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKSSK.',
+'.KSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSK.',
+'.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.',
+'.KPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPK.',
+'.KPPRRRRRRRRRRRRRRRRRPPPPPPPPPPPPPPPPPPPK.',
+'.KPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPK.',
+'.KPPRRRRRRRRRRPPPPPPPPPPPPPPPPPPPPPPPPPPK.',
+'.KPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPK.',
+'.KPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPK.',
+'.KPKKKKKKKKKKKKKKKKKKKKKKKKKKPPPPPPPPPPPK.',
+'.KPKRRRRRRRRRRRRRRRRRRRRRRRRKPPPPPPPPPPPK.',
+'.KPKRKKKKKKKKKKKKKKKKKKKKKKRKPPPPPPPPPPPK.',
+'.KPKRKMMLLLLLLLLLLLLLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLLLLLLLLLLLLLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLLLLLLLLLLLLLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKKKKKKKKKKKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKDDDDDDDDMKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLKKKKKKPPPPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLKKNNNNNNKKPPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKKNNNSSSSNNKKPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLKKKNNSSSSSSSSNKKPPPPPPPK.',
+'.KPKRKMMLKMMMMMMMKRKNSSSSSSSSSSNKPPPPPPPK.',
+'.KPKRKMMLKKKKKKKKKKNNSSSKKKSSSSNNKPPPPPPK.',
+'.KPKRKMMLLLLLLLLLLKNSSSSKKKSYYSSNKPPPPPPK.',
+'.KPKRKMMLLLLLLLLLLKNSSSSKKKSYOSSNKPPPPPPK.',
+'.KPKRKMMLLLLLLLLLLKNSSSSSKSSSSSSNKPPPPPPK.',
+'.KPKRKMMLLLLLLLLLLKNSSSSSKSSSSSSNKPPPPPPK.',
+'.KPKRKMMLLLLLLLLLKKNNSSSSSSSSSSNNKPPPPPPK.',
+'.KPKRKMMLKKKKKKKKKRKNSSSSSSSSSSNKPPPPPPPK.',
+'.KPKRKMMLKDDDDDDDKRKKNSSSSSSSSNNKPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLKRRKKNNSSSSNNNNNPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLKKKKKKNNNNNNKKNNNPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLKKKKKKPPPNNNPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPNNNPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPNNNPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPPNKKPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPPPKKPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKDLLLLLLLMKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKMMMMMMMMMKLLLLDDKRKPPPPPPPPPPPK.',
+'.KPKRKMMLKKKKKKKKKKKLLLLDDKRKPPPPPPPPPPPK.',
+'.KKKRKMMLLLLLLLLLLLLLLLLDDKRKKKKKKKKKKKKK.',
+'.KRKRKMMLLLLLLLLLLLLLLLLDDKRKRRRRRRRRRRRK.',
+'.KRKRKMMLLLLLLLLLLLLLLLLDDKRKRRRRRRRRRRRK.',
+'.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.',
+'.KRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRK.',
+'.KRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRK.',
+'.KRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRK.',
+'.KRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRK.',
+'.KRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRK.',
+'.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.',
+'.........................................'
+];
+const svg=document.getElementById('art'),NS='http://www.w3.org/2000/svg';
+svg.setAttribute('width',ART[0].length*PX);svg.setAttribute('height',ART.length*PX);
+svg.setAttribute('viewBox','0 0 '+ART[0].length+' '+ART.length);
+ART.forEach((row,y)=>{for(const m of row.matchAll(/([^.])\1*/g)){const r=document.createElementNS(NS,'rect');
+r.setAttribute('x',m.index);r.setAttribute('y',y);r.setAttribute('width',m[0].length);r.setAttribute('height',1);r.setAttribute('fill',PALETTE[m[1]]);svg.appendChild(r);}});
+</script></body></html>
