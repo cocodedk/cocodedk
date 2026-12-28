@@ -81,18 +81,18 @@
     "url": "https://ai.cocode.dk/",
     "versions": {
       "da": {
-        "description": "Se to ens neurale netværk løse den samme labyrint: det ene ræsonnerer i ord (tankekæde), det andet i vektorer (latent ræsonnering). Tryk på afspil og sammenlign.",
-        "title": "Tankekæde vs. latent ræsonnering",
+        "description": "Korte animationer, der viser, hvordan AI-sprogmodeller virker: hvordan de ræsonnerer, hvordan de er bygget, og hvorfor de afviser. Vælg en, og tryk på afspil.",
+        "title": "Sådan virker AI-sprogmodeller, i korte animationer",
         "url": "https://ai.cocode.dk/da/"
       },
       "en": {
-        "description": "See two identical neural networks solve the same maze: one reasons in words (chain-of-thought), the other in vectors (latent reasoning). Press play to compare.",
-        "title": "Chain-of-thought vs latent reasoning",
+        "description": "Short animations that show how AI language models work: how they reason, how they are built and why they refuse. Each one takes under two minutes.",
+        "title": "How AI language models work, in short animations",
         "url": "https://ai.cocode.dk/"
       },
       "fa": {
-        "description": "ببینید دو شبکهٔ عصبی یکسان چگونه یک هزارتو را حل می‌کنند: یکی با کلمه‌ها استدلال می‌کند (زنجیرهٔ فکر) و دیگری با بردارها (استدلال نهفته). پخش را بزنید و مقایسه کنید.",
-        "title": "زنجیرهٔ فکر در برابر استدلال نهفته",
+        "description": "پویانمایی‌های کوتاهی که نشان می‌دهند مدل‌های زبانی هوش مصنوعی چگونه کار می‌کنند: چگونه استدلال می‌کنند، چگونه ساخته شده‌اند و چرا گاهی پاسخ نمی‌دهند.",
+        "title": "مدل‌های زبانی هوش مصنوعی چگونه کار می‌کنند، در پویانمایی‌های کوتاه",
         "url": "https://ai.cocode.dk/fa/"
       }
     }
@@ -583,6 +583,24 @@
         "description": "How many days have you been alive? LifeMeter turns your birthdate into a live dashboard — days, seconds, food consumed, global deaths and births. Free Android app.",
         "title": "LifeMeter — Your Life, by the Numbers",
         "url": "https://lifemeter.cocode.dk/"
+      }
+    }
+  },
+  "likeness": {
+    "image": "https://likeness.cocode.dk/og.png",
+    "repo": "likeness",
+    "status": 200,
+    "url": "https://likeness.cocode.dk/",
+    "versions": {
+      "en": {
+        "description": "Look at the camera, turn left, turn right. The app takes the photos by itself, and a Blender add-on turns the scan into an MPFB head. Free and open source.",
+        "title": "Likeness: scan a face with your phone, get a Blender head",
+        "url": "https://likeness.cocode.dk/"
+      },
+      "fa": {
+        "description": "به دوربین نگاه کنید، به چپ بچرخید، به راست بچرخید. برنامه خودش عکس‌ها را می‌گیرد و یک افزونه‌ی بلندر از اسکن یک سر MPFB می‌سازد. رایگان و متن‌باز.",
+        "title": "Likeness: چهره را با گوشی اسکن کنید، در بلندر سر تحویل بگیرید",
+        "url": "https://likeness.cocode.dk/fa/"
       }
     }
   },
@@ -1287,6 +1305,24 @@
         "description": "ابزار رایگان Python برای رونویسی هوشمند ویدیو با OpenAI Whisper و استخراج فریم‌های کلیدی.",
         "title": "WhisperFrame — رونویسی هوشمند ویدیو با Whisper",
         "url": "https://whisperframe.cocode.dk/fa/"
+      }
+    }
+  },
+  "wifi-keep": {
+    "image": "https://wifi-keep.cocode.dk/og.png",
+    "repo": "wifi-keep",
+    "status": 200,
+    "url": "https://wifi-keep.cocode.dk/",
+    "versions": {
+      "en": {
+        "description": "Pick a network once. wifi-keep brings your Linux laptop back to it whenever it is in range.",
+        "title": "Keep Linux connected to the Wi-Fi you chose",
+        "url": "https://wifi-keep.cocode.dk/"
+      },
+      "fa": {
+        "description": "یک بار شبکه را انتخاب کن. هر وقت در دسترس باشد، wifi-keep لپ‌تاپ لینوکسی‌ات را به آن برمی‌گرداند.",
+        "title": "لینوکس را روی وای‌فای دلخواهت نگه دار",
+        "url": "https://wifi-keep.cocode.dk/fa/"
       }
     }
   },
